@@ -1,0 +1,1321 @@
+﻿Ho_Ten,Thanh_Pho,Phong_Ban,Chuc_Vu,Gioi_Tinh,Tuoi,Kinh_Nghiem,Hoc_Van,Luong,Nhom_Luong,Nhom_Luong_DuDoan
+NV0000,Hai Phong,Giao thong Van tai,Nhan vien,Nam,42,19,Dai hoc,18.02,Thấp,Thấp
+NV0001,Can Tho,Giao thong Van tai,Truong phong,Nam,33,8,Thac si,35.46,Cao,Cao
+NV0002,Hai Phong,Giao thong Van tai,Nhan vien,Nu,38,14,Cao dang,13.26,Thấp,Thấp
+NV0003,Da Nang,Giao thong Van tai,Nhan vien,Nam,37,15,Dai hoc,16.67,Thấp,Thấp
+NV0004,Can Tho,Giao thong Van tai,Nhan vien,Nu,22,0,Cao dang,13.64,Thấp,Thấp
+NV0005,Can Tho,Giao thong Van tai,Chuyen vien,Nam,46,23,Dai hoc,20.23,Thấp,Thấp
+NV0006,Hai Phong,Giao thong Van tai,Chuyen vien,Nu,40,15,Dai hoc,22.82,Trung bình,Thấp
+NV0007,Hai Phong,Giao thong Van tai,Chuyen vien,Nam,45,22,Tien si,29.81,Trung bình,Trung bình
+NV0008,Hai Phong,Giao thong Van tai,Nhan vien,Nu,31,6,Trung cap,12.96,Thấp,Thấp
+NV0009,Da Nang,Giao thong Van tai,Pho phong,Nu,35,13,Tien si,37.45,Cao,Cao
+NV0010,Ho Chi Minh,Giao thong Van tai,Chuyen vien,Nam,26,2,Dai hoc,21.08,Thấp,Thấp
+NV0011,Da Nang,Giao thong Van tai,Chuyen vien,Nam,47,24,Dai hoc,25.58,Trung bình,Trung bình
+NV0012,Ha Noi,Giao thong Van tai,Nhan vien,Nam,23,0,Thac si,19.38,Thấp,Thấp
+NV0013,Da Nang,Giao thong Van tai,Chuyen vien,Nam,39,15,Dai hoc,23.51,Trung bình,Thấp
+NV0014,Ho Chi Minh,Giao thong Van tai,Truong phong,Nam,23,0,Thac si,40.37,Cao,Cao
+NV0015,Can Tho,Giao thong Van tai,Truong phong,Nam,35,11,Dai hoc,32.19,Cao,Cao
+NV0016,Da Nang,Giao thong Van tai,Truong phong,Nam,34,9,Dai hoc,33.11,Cao,Cao
+NV0017,Ho Chi Minh,Giao thong Van tai,Nhan vien,Nam,37,12,Dai hoc,17.99,Thấp,Thấp
+NV0018,Ho Chi Minh,Giao thong Van tai,Nhan vien,Nu,33,8,Tien si,23.34,Trung bình,Trung bình
+NV0019,Can Tho,Giao thong Van tai,Nhan vien,Nam,59,35,Thac si,21.97,Trung bình,Thấp
+NV0020,Hai Phong,Giao thong Van tai,Pho phong,Nu,43,18,Thac si,35.99,Cao,Cao
+NV0021,Hai Phong,Giao thong Van tai,Chuyen vien,Nu,27,4,Dai hoc,18.27,Thấp,Thấp
+NV0022,Can Tho,Giao thong Van tai,Chuyen vien,Nu,42,17,Cao dang,15.46,Thấp,Thấp
+NV0023,Ha Noi,Giao thong Van tai,Nhan vien,Nam,48,26,Dai hoc,20.25,Thấp,Thấp
+NV0024,Can Tho,Giao thong Van tai,Giam doc,Nu,36,14,Dai hoc,51.68,Cao,Cao
+NV0025,Ho Chi Minh,Giao thong Van tai,Truong phong,Nu,40,16,Dai hoc,42.44,Cao,Cao
+NV0026,Ha Noi,Giao thong Van tai,Giam doc,Nam,56,31,Tien si,96.08,Cao,Cao
+NV0027,Hai Phong,Giao thong Van tai,Nhan vien,Nam,51,27,Thac si,18.25,Thấp,Thấp
+NV0028,Da Nang,Giao thong Van tai,Nhan vien,Nu,43,20,Dai hoc,14.4,Thấp,Thấp
+NV0029,Ha Noi,Giao thong Van tai,Chuyen vien,Nam,51,29,Dai hoc,29.69,Trung bình,Trung bình
+NV0030,Da Nang,Giao thong Van tai,Nhan vien,Nu,22,0,Dai hoc,33.34,Cao,Thấp
+NV0031,Hai Phong,Giao thong Van tai,Chuyen vien,Nu,28,6,Dai hoc,18.78,Thấp,Thấp
+NV0032,Ha Noi,Giao thong Van tai,Chuyen vien,Nu,26,2,Dai hoc,24.21,Trung bình,Trung bình
+NV0033,Ho Chi Minh,Giao thong Van tai,Pho phong,Nam,42,19,Thac si,42.51,Cao,Cao
+NV0034,Hai Phong,Giao thong Van tai,Truong phong,Nam,32,8,Dai hoc,31.4,Trung bình,Trung bình
+NV0035,Da Nang,Giao thong Van tai,Nhan vien,Nam,22,0,Thac si,16.67,Thấp,Thấp
+NV0036,Da Nang,Giao thong Van tai,Nhan vien,Nam,53,28,Tien si,24.4,Trung bình,Trung bình
+NV0037,Can Tho,Giao thong Van tai,Truong phong,Nam,30,5,Tien si,40.84,Cao,Cao
+NV0038,Ho Chi Minh,Giao thong Van tai,Nhan vien,Nam,53,30,Trung cap,17.1,Thấp,Thấp
+NV0039,Ho Chi Minh,Giao thong Van tai,Truong phong,Nu,22,0,Thac si,40.18,Cao,Cao
+NV0040,Hai Phong,Giao thong Van tai,Nhan vien,Nu,59,35,Trung cap,16.91,Thấp,Thấp
+NV0041,Ho Chi Minh,Giao thong Van tai,Nhan vien,Nam,44,19,Dai hoc,20.12,Thấp,Thấp
+NV0042,Ha Noi,Giao thong Van tai,Nhan vien,Nu,34,11,Dai hoc,17.93,Thấp,Thấp
+NV0043,Hai Phong,Giao thong Van tai,Truong phong,Nu,43,20,Trung cap,30.08,Trung bình,Trung bình
+NV0044,Can Tho,Giao thong Van tai,Pho giam doc,Nam,31,7,Thac si,47.75,Cao,Cao
+NV0045,Ha Noi,Giao thong Van tai,Truong phong,Nam,29,6,Trung cap,29.41,Trung bình,Trung bình
+NV0046,Ho Chi Minh,Giao thong Van tai,Pho phong,Nu,53,30,Thac si,41.76,Cao,Cao
+NV0047,Hai Phong,Giao thong Van tai,Nhan vien,Nam,42,17,Dai hoc,15.44,Thấp,Thấp
+NV0048,Ho Chi Minh,Giao thong Van tai,Truong phong,Nu,34,9,Dai hoc,37.73,Cao,Cao
+NV0049,Ho Chi Minh,Giao thong Van tai,Truong phong,Nu,29,6,Tien si,51.95,Cao,Cao
+NV0050,Hai Phong,Giao thong Van tai,Truong phong,Nu,41,16,Dai hoc,33.73,Cao,Cao
+NV0051,Hai Phong,Giao thong Van tai,Nhan vien,Nam,50,25,Tien si,20.53,Thấp,Thấp
+NV0052,Hai Phong,Giao thong Van tai,Nhan vien,Nam,38,16,Thac si,16.66,Thấp,Thấp
+NV0053,Can Tho,Giao thong Van tai,Pho phong,Nu,38,15,Cao dang,24.66,Trung bình,Trung bình
+NV0054,Ha Noi,Giao thong Van tai,Nhan vien,Nu,38,15,Tien si,22.03,Trung bình,Trung bình
+NV0055,Can Tho,Giao thong Van tai,Nhan vien,Nam,39,14,Dai hoc,16.01,Thấp,Thấp
+NV0056,Da Nang,Giao thong Van tai,Pho phong,Nam,30,8,Trung cap,20.13,Thấp,Thấp
+NV0057,Can Tho,Giao thong Van tai,Nhan vien,Nu,43,19,Dai hoc,16.5,Thấp,Thấp
+NV0058,Ho Chi Minh,Giao thong Van tai,Nhan vien,Nam,22,0,Trung cap,15.51,Thấp,Thấp
+NV0059,Hai Phong,Giao thong Van tai,Nhan vien,Nam,46,24,Dai hoc,14.79,Thấp,Thấp
+NV0060,Ho Chi Minh,Giao thong Van tai,Pho phong,Nu,46,24,Tien si,48.81,Cao,Cao
+NV0061,Can Tho,Giao thong Van tai,Nhan vien,Nam,28,3,Dai hoc,12.48,Thấp,Thấp
+NV0062,Can Tho,Giao thong Van tai,Chuyen vien,Nam,34,10,Dai hoc,17.18,Thấp,Thấp
+NV0063,Can Tho,Giao thong Van tai,Truong phong,Nam,36,14,Dai hoc,33.34,Cao,Cao
+NV0064,Ha Noi,Giao thong Van tai,Pho giam doc,Nu,34,11,Thac si,53.17,Cao,Cao
+NV0065,Hai Phong,Giao thong Van tai,Nhan vien,Nu,49,27,Thac si,18.82,Thấp,Thấp
+NV0066,Ho Chi Minh,Giao thong Van tai,Chuyen vien,Nam,40,18,Tien si,35.13,Cao,Trung bình
+NV0067,Hai Phong,Giao thong Van tai,Chuyen vien,Nu,31,9,Dai hoc,22.47,Trung bình,Trung bình
+NV0068,Hai Phong,Giao thong Van tai,Pho giam doc,Nam,41,18,Dai hoc,44.73,Cao,Cao
+NV0069,Ha Noi,Giao thong Van tai,Pho phong,Nam,32,10,Dai hoc,31.92,Trung bình,Trung bình
+NV0070,Ho Chi Minh,Giao thong Van tai,Truong phong,Nu,22,0,Dai hoc,34.37,Cao,Cao
+NV0071,Can Tho,Giao thong Van tai,Nhan vien,Nu,54,30,Dai hoc,18.78,Thấp,Thấp
+NV0072,Ho Chi Minh,Giao thong Van tai,Nhan vien,Nu,54,30,Thac si,21.86,Trung bình,Trung bình
+NV0073,Ho Chi Minh,Giao thong Van tai,Chuyen vien,Nam,35,12,Dai hoc,22.58,Trung bình,Trung bình
+NV0074,Da Nang,Giao thong Van tai,Nhan vien,Nam,41,16,Thac si,17.17,Thấp,Thấp
+NV0075,Da Nang,Giao thong Van tai,Truong phong,Nu,33,9,Thac si,37.85,Cao,Cao
+NV0076,Hai Phong,Giao thong Van tai,Nhan vien,Nam,22,0,Dai hoc,14.12,Thấp,Thấp
+NV0077,Ho Chi Minh,Giao thong Van tai,Pho phong,Nam,57,32,Thac si,43.68,Cao,Cao
+NV0078,Ha Noi,Giao thong Van tai,Nhan vien,Nu,39,14,Dai hoc,16.32,Thấp,Thấp
+NV0079,Ha Noi,Giao thong Van tai,Chuyen vien,Nu,55,32,Trung cap,24.59,Trung bình,Trung bình
+NV0080,Da Nang,Giao thong Van tai,Pho phong,Nam,36,12,Dai hoc,26.7,Trung bình,Trung bình
+NV0081,Can Tho,Giao thong Van tai,Pho phong,Nam,27,4,Dai hoc,23.06,Trung bình,Trung bình
+NV0082,Ho Chi Minh,Giao thong Van tai,Nhan vien,Nu,37,13,Dai hoc,20.56,Thấp,Thấp
+NV0083,Ho Chi Minh,Giao thong Van tai,Chuyen vien,Nu,22,0,Dai hoc,20.72,Thấp,Thấp
+NV0084,Hai Phong,Giao thong Van tai,Nhan vien,Nam,31,6,Dai hoc,12.08,Thấp,Thấp
+NV0085,Ho Chi Minh,Giao thong Van tai,Nhan vien,Nam,22,0,Tien si,22.83,Trung bình,Trung bình
+NV0086,Da Nang,Giao thong Van tai,Chuyen vien,Nu,32,7,Thac si,25.33,Trung bình,Trung bình
+NV0087,Da Nang,Giao thong Van tai,Pho phong,Nu,47,24,Tien si,40.97,Cao,Cao
+NV0088,Can Tho,Giao thong Van tai,Nhan vien,Nam,40,15,Cao dang,12.18,Thấp,Thấp
+NV0089,Hai Phong,Giao thong Van tai,Pho giam doc,Nam,36,13,Dai hoc,41.43,Cao,Cao
+NV0090,Ha Noi,Giao thong Van tai,Nhan vien,Nam,37,14,Dai hoc,15.92,Thấp,Thấp
+NV0091,Can Tho,Giao thong Van tai,Pho giam doc,Nu,41,19,Dai hoc,41.95,Cao,Cao
+NV0092,Can Tho,Giao thong Van tai,Pho giam doc,Nu,41,18,Thac si,48.28,Cao,Cao
+NV0093,Da Nang,Giao thong Van tai,Nhan vien,Nu,22,0,Dai hoc,14.58,Thấp,Thấp
+NV0094,Da Nang,Giao thong Van tai,Chuyen vien,Nu,22,0,Dai hoc,22.02,Trung bình,Trung bình
+NV0095,Hai Phong,Giao thong Van tai,Nhan vien,Nu,29,6,Dai hoc,14.56,Thấp,Thấp
+NV0096,Can Tho,Giao thong Van tai,Pho phong,Nu,44,20,Dai hoc,31.45,Trung bình,Trung bình
+NV0097,Hai Phong,Giao thong Van tai,Pho phong,Nam,53,29,Thac si,36.16,Cao,Cao
+NV0098,Can Tho,Giao thong Van tai,Chuyen vien,Nam,38,13,Cao dang,22.76,Trung bình,Thấp
+NV0099,Ha Noi,Giao thong Van tai,Pho phong,Nam,51,28,Dai hoc,38.68,Cao,Cao
+NV0100,Ha Noi,Giao thong Van tai,Nhan vien,Nam,33,10,Tien si,20.55,Thấp,Thấp
+NV0101,Ha Noi,Giao thong Van tai,Chuyen vien,Nu,39,14,Thac si,29.43,Trung bình,Trung bình
+NV0102,Ho Chi Minh,Giao thong Van tai,Pho phong,Nu,24,2,Cao dang,30.21,Trung bình,Trung bình
+NV0103,Ho Chi Minh,Giao thong Van tai,Pho giam doc,Nam,38,13,Dai hoc,52.69,Cao,Cao
+NV0104,Ha Noi,Giao thong Van tai,Pho phong,Nu,46,22,Tien si,41.94,Cao,Cao
+NV0105,Da Nang,Giao thong Van tai,Chuyen vien,Nam,35,11,Dai hoc,19.35,Thấp,Thấp
+NV0106,Hai Phong,Giao thong Van tai,Nhan vien,Nu,48,25,Dai hoc,13.67,Thấp,Thấp
+NV0107,Ho Chi Minh,Giao thong Van tai,Chuyen vien,Nu,35,10,Dai hoc,23.02,Trung bình,Trung bình
+NV0108,Hai Phong,Giao thong Van tai,Nhan vien,Nam,51,28,Dai hoc,16.5,Thấp,Thấp
+NV0109,Da Nang,Giao thong Van tai,Nhan vien,Nam,35,12,Dai hoc,18.09,Thấp,Thấp
+NV0110,Da Nang,Giao thong Van tai,Chuyen vien,Nam,40,16,Thac si,25.74,Trung bình,Trung bình
+NV0111,Ha Noi,Giao thong Van tai,Truong phong,Nam,47,25,Dai hoc,44.38,Cao,Cao
+NV0112,Hai Phong,Giao thong Van tai,Nhan vien,Nu,46,22,Thac si,15.65,Thấp,Thấp
+NV0113,Da Nang,Giao thong Van tai,Nhan vien,Nu,22,0,Trung cap,10.46,Thấp,Thấp
+NV0114,Da Nang,Giao thong Van tai,Nhan vien,Nam,41,18,Thac si,20.39,Thấp,Thấp
+NV0115,Ha Noi,Giao thong Van tai,Nhan vien,Nu,34,9,Dai hoc,16.63,Thấp,Thấp
+NV0116,Ha Noi,Giao thong Van tai,Chuyen vien,Nu,34,11,Dai hoc,24.34,Trung bình,Trung bình
+NV0117,Ho Chi Minh,Giao thong Van tai,Pho phong,Nam,55,32,Dai hoc,38.39,Cao,Cao
+NV0118,Da Nang,Giao thong Van tai,Nhan vien,Nam,49,26,Tien si,25.66,Trung bình,Trung bình
+NV0119,Ha Noi,Giao thong Van tai,Chuyen vien,Nu,48,24,Cao dang,25.35,Trung bình,Trung bình
+NV0120,Da Nang,Giao thong Van tai,Nhan vien,Nu,54,30,Dai hoc,19.82,Thấp,Thấp
+NV0121,Ha Noi,Giao thong Van tai,Chuyen vien,Nam,41,19,Cao dang,23.41,Trung bình,Trung bình
+NV0122,Hai Phong,Giao thong Van tai,Nhan vien,Nu,46,22,Dai hoc,16.03,Thấp,Thấp
+NV0123,Hai Phong,Giao thong Van tai,Chuyen vien,Nam,40,16,Dai hoc,18.85,Thấp,Thấp
+NV0124,Hai Phong,Giao thong Van tai,Chuyen vien,Nam,33,11,Cao dang,22.69,Trung bình,Trung bình
+NV0125,Da Nang,Giao thong Van tai,Chuyen vien,Nu,30,7,Thac si,24.0,Trung bình,Trung bình
+NV0126,Ha Noi,Giao thong Van tai,Nhan vien,Nam,47,25,Cao dang,16.76,Thấp,Thấp
+NV0127,Can Tho,Giao thong Van tai,Chuyen vien,Nam,41,19,Thac si,25.65,Trung bình,Trung bình
+NV0128,Ho Chi Minh,Giao thong Van tai,Chuyen vien,Nu,51,29,Tien si,40.9,Cao,Cao
+NV0129,Ho Chi Minh,Giao thong Van tai,Pho phong,Nam,46,23,Cao dang,33.01,Cao,Cao
+NV0130,Ha Noi,Y te Cong dong,Nhan vien,Nam,44,19,Thac si,25.67,Trung bình,Trung bình
+NV0131,Ho Chi Minh,Y te Cong dong,Truong phong,Nu,47,25,Cao dang,42.53,Cao,Cao
+NV0132,Can Tho,Y te Cong dong,Nhan vien,Nu,39,16,Dai hoc,19.85,Thấp,Thấp
+NV0133,Ha Noi,Y te Cong dong,Truong phong,Nu,27,4,Trung cap,29.49,Trung bình,Trung bình
+NV0134,Da Nang,Y te Cong dong,Chuyen vien,Nam,63,38,Tien si,40.43,Cao,Cao
+NV0135,Can Tho,Y te Cong dong,Chuyen vien,Nu,33,10,Dai hoc,22.11,Trung bình,Thấp
+NV0136,Hai Phong,Y te Cong dong,Pho phong,Nam,22,0,Cao dang,22.76,Trung bình,Trung bình
+NV0137,Hai Phong,Y te Cong dong,Pho phong,Nam,47,24,Dai hoc,33.5,Cao,Cao
+NV0138,Can Tho,Y te Cong dong,Giam doc,Nam,49,26,Dai hoc,64.25,Cao,Cao
+NV0139,Ha Noi,Y te Cong dong,Nhan vien,Nam,42,19,Tien si,29.29,Trung bình,Trung bình
+NV0140,Ha Noi,Y te Cong dong,Pho giam doc,Nam,39,16,Thac si,62.32,Cao,Cao
+NV0141,Hai Phong,Y te Cong dong,Truong phong,Nam,61,38,Thac si,54.94,Cao,Cao
+NV0142,Da Nang,Y te Cong dong,Nhan vien,Nam,40,15,Tien si,25.51,Trung bình,Trung bình
+NV0143,Can Tho,Y te Cong dong,Nhan vien,Nam,46,23,Dai hoc,16.2,Thấp,Thấp
+NV0144,Can Tho,Y te Cong dong,Nhan vien,Nam,37,12,Dai hoc,18.86,Thấp,Thấp
+NV0145,Ha Noi,Y te Cong dong,Chuyen vien,Nam,42,17,Thac si,34.43,Cao,Cao
+NV0146,Da Nang,Y te Cong dong,Truong phong,Nam,26,4,Thac si,40.61,Cao,Cao
+NV0147,Hai Phong,Y te Cong dong,Pho phong,Nu,36,12,Dai hoc,30.94,Trung bình,Trung bình
+NV0148,Ha Noi,Y te Cong dong,Nhan vien,Nu,35,10,Cao dang,17.82,Thấp,Thấp
+NV0149,Ha Noi,Y te Cong dong,Chuyen vien,Nu,52,29,Dai hoc,67.73,Cao,Cao
+NV0150,Can Tho,Y te Cong dong,Truong phong,Nu,39,16,Tien si,51.53,Cao,Cao
+NV0151,Ho Chi Minh,Y te Cong dong,Pho phong,Nu,49,25,Thac si,44.56,Cao,Cao
+NV0152,Can Tho,Y te Cong dong,Pho phong,Nu,41,17,Cao dang,27.47,Trung bình,Trung bình
+NV0153,Da Nang,Y te Cong dong,Nhan vien,Nam,44,20,Dai hoc,19.1,Thấp,Thấp
+NV0154,Hai Phong,Y te Cong dong,Pho phong,Nam,42,17,Thac si,37.97,Cao,Cao
+NV0155,Can Tho,Y te Cong dong,Pho giam doc,Nam,42,20,Dai hoc,49.95,Cao,Cao
+NV0156,Da Nang,Y te Cong dong,Nhan vien,Nam,49,26,Dai hoc,18.3,Thấp,Thấp
+NV0157,Can Tho,Y te Cong dong,Pho phong,Nu,63,38,Dai hoc,33.25,Cao,Cao
+NV0158,Da Nang,Y te Cong dong,Pho phong,Nu,44,19,Dai hoc,36.93,Cao,Cao
+NV0159,Can Tho,Y te Cong dong,Giam doc,Nu,27,5,Dai hoc,54.0,Cao,Cao
+NV0160,Ho Chi Minh,Y te Cong dong,Chuyen vien,Nam,24,1,Thac si,32.23,Cao,Trung bình
+NV0161,Hai Phong,Y te Cong dong,Chuyen vien,Nam,33,9,Thac si,21.83,Trung bình,Trung bình
+NV0162,Can Tho,Y te Cong dong,Pho phong,Nu,37,12,Cao dang,26.16,Trung bình,Trung bình
+NV0163,Can Tho,Y te Cong dong,Chuyen vien,Nu,35,10,Cao dang,20.91,Thấp,Thấp
+NV0164,Ho Chi Minh,Y te Cong dong,Truong phong,Nu,24,1,Dai hoc,38.67,Cao,Cao
+NV0165,Ha Noi,Y te Cong dong,Truong phong,Nam,41,19,Thac si,53.25,Cao,Cao
+NV0166,Ho Chi Minh,Y te Cong dong,Pho giam doc,Nu,41,18,Thac si,71.28,Cao,Cao
+NV0167,Da Nang,Y te Cong dong,Chuyen vien,Nu,51,28,Dai hoc,29.07,Trung bình,Trung bình
+NV0168,Da Nang,Y te Cong dong,Nhan vien,Nu,55,33,Thac si,26.62,Trung bình,Trung bình
+NV0169,Can Tho,Y te Cong dong,Giam doc,Nu,36,11,Dai hoc,59.27,Cao,Cao
+NV0170,Hai Phong,Y te Cong dong,Pho phong,Nu,38,15,Dai hoc,31.7,Trung bình,Trung bình
+NV0171,Ho Chi Minh,Y te Cong dong,Chuyen vien,Nu,49,27,Dai hoc,32.17,Cao,Cao
+NV0172,Ha Noi,Y te Cong dong,Giam doc,Nu,22,0,Dai hoc,65.6,Cao,Cao
+NV0173,Can Tho,Y te Cong dong,Chuyen vien,Nam,44,21,Dai hoc,21.78,Trung bình,Trung bình
+NV0174,Hai Phong,Y te Cong dong,Chuyen vien,Nu,42,17,Dai hoc,23.53,Trung bình,Trung bình
+NV0175,Ha Noi,Y te Cong dong,Nhan vien,Nam,37,14,Cao dang,20.8,Thấp,Thấp
+NV0176,Ho Chi Minh,Y te Cong dong,Chuyen vien,Nu,40,18,Tien si,39.61,Cao,Cao
+NV0177,Ho Chi Minh,Y te Cong dong,Pho phong,Nu,22,0,Dai hoc,32.58,Cao,Cao
+NV0178,Can Tho,Y te Cong dong,Chuyen vien,Nu,22,0,Tien si,26.96,Trung bình,Trung bình
+NV0179,Can Tho,Y te Cong dong,Nhan vien,Nam,46,24,Thac si,23.44,Trung bình,Trung bình
+NV0180,Can Tho,Y te Cong dong,Chuyen vien,Nam,34,11,Trung cap,18.54,Thấp,Thấp
+NV0181,Hai Phong,Y te Cong dong,Chuyen vien,Nam,39,14,Cao dang,20.53,Thấp,Trung bình
+NV0182,Da Nang,Y te Cong dong,Giam doc,Nam,22,0,Dai hoc,57.01,Cao,Cao
+NV0183,Hai Phong,Y te Cong dong,Nhan vien,Nam,38,13,Tien si,23.43,Trung bình,Trung bình
+NV0184,Hai Phong,Y te Cong dong,Pho phong,Nu,46,22,Tien si,42.62,Cao,Cao
+NV0185,Ho Chi Minh,Y te Cong dong,Chuyen vien,Nu,41,17,Tien si,41.7,Cao,Cao
+NV0186,Da Nang,Y te Cong dong,Pho phong,Nu,43,21,Cao dang,34.04,Cao,Cao
+NV0187,Ho Chi Minh,Y te Cong dong,Giam doc,Nu,35,11,Thac si,81.19,Cao,Cao
+NV0188,Da Nang,Y te Cong dong,Nhan vien,Nu,45,21,Thac si,23.53,Trung bình,Trung bình
+NV0189,Ho Chi Minh,Y te Cong dong,Nhan vien,Nam,51,27,Thac si,30.05,Trung bình,Trung bình
+NV0190,Ho Chi Minh,Y te Cong dong,Chuyen vien,Nam,34,10,Dai hoc,28.27,Trung bình,Trung bình
+NV0191,Ho Chi Minh,Y te Cong dong,Chuyen vien,Nam,38,15,Tien si,42.24,Cao,Cao
+NV0192,Hai Phong,Y te Cong dong,Nhan vien,Nam,48,24,Dai hoc,23.73,Trung bình,Trung bình
+NV0193,Can Tho,Y te Cong dong,Pho phong,Nu,35,11,Dai hoc,30.19,Trung bình,Trung bình
+NV0194,Da Nang,Y te Cong dong,Chuyen vien,Nam,22,0,Thac si,25.56,Trung bình,Trung bình
+NV0195,Ha Noi,Y te Cong dong,Chuyen vien,Nu,28,3,Thac si,31.07,Trung bình,Trung bình
+NV0196,Can Tho,Y te Cong dong,Nhan vien,Nam,56,31,Thac si,22.62,Trung bình,Trung bình
+NV0197,Can Tho,Y te Cong dong,Pho giam doc,Nam,40,15,Dai hoc,50.13,Cao,Cao
+NV0198,Hai Phong,Y te Cong dong,Nhan vien,Nu,30,7,Dai hoc,14.94,Thấp,Thấp
+NV0199,Ho Chi Minh,Y te Cong dong,Pho giam doc,Nam,30,6,Thac si,64.59,Cao,Cao
+NV0200,Da Nang,Y te Cong dong,Truong phong,Nu,60,36,Dai hoc,45.4,Cao,Cao
+NV0201,Hai Phong,Y te Cong dong,Chuyen vien,Nam,38,13,Dai hoc,23.75,Trung bình,Trung bình
+NV0202,Hai Phong,Y te Cong dong,Nhan vien,Nu,41,17,Dai hoc,17.78,Thấp,Thấp
+NV0203,Hai Phong,Y te Cong dong,Chuyen vien,Nu,43,19,Thac si,32.38,Cao,Cao
+NV0204,Can Tho,Y te Cong dong,Chuyen vien,Nam,26,4,Dai hoc,20.01,Thấp,Thấp
+NV0205,Can Tho,Y te Cong dong,Truong phong,Nu,40,17,Dai hoc,34.78,Cao,Cao
+NV0206,Ha Noi,Y te Cong dong,Nhan vien,Nam,44,21,Dai hoc,25.19,Trung bình,Trung bình
+NV0207,Ha Noi,Y te Cong dong,Chuyen vien,Nu,43,21,Dai hoc,27.97,Trung bình,Trung bình
+NV0208,Can Tho,Y te Cong dong,Chuyen vien,Nam,48,23,Dai hoc,26.57,Trung bình,Trung bình
+NV0209,Hai Phong,Y te Cong dong,Giam doc,Nu,30,7,Dai hoc,58.5,Cao,Cao
+NV0210,Ho Chi Minh,Y te Cong dong,Nhan vien,Nu,25,3,Trung cap,16.16,Thấp,Thấp
+NV0211,Ha Noi,Y te Cong dong,Nhan vien,Nam,25,3,Dai hoc,16.69,Thấp,Thấp
+NV0212,Can Tho,Y te Cong dong,Chuyen vien,Nu,42,18,Tien si,31.77,Trung bình,Cao
+NV0213,Ho Chi Minh,Y te Cong dong,Nhan vien,Nam,33,8,Dai hoc,22.2,Trung bình,Trung bình
+NV0214,Can Tho,Y te Cong dong,Nhan vien,Nu,33,10,Tien si,20.77,Thấp,Thấp
+NV0215,Ho Chi Minh,Y te Cong dong,Truong phong,Nam,47,25,Dai hoc,47.4,Cao,Cao
+NV0216,Da Nang,Y te Cong dong,Nhan vien,Nu,43,20,Cao dang,19.66,Thấp,Thấp
+NV0217,Can Tho,Y te Cong dong,Nhan vien,Nam,33,8,Dai hoc,16.5,Thấp,Thấp
+NV0218,Can Tho,Y te Cong dong,Chuyen vien,Nu,22,0,Cao dang,21.47,Thấp,Thấp
+NV0219,Ha Noi,Y te Cong dong,Chuyen vien,Nam,44,20,Tien si,42.67,Cao,Cao
+NV0220,Ho Chi Minh,Y te Cong dong,Nhan vien,Nu,30,5,Cao dang,16.65,Thấp,Thấp
+NV0221,Ho Chi Minh,Y te Cong dong,Giam doc,Nam,32,7,Dai hoc,67.89,Cao,Cao
+NV0222,Can Tho,Y te Cong dong,Nhan vien,Nam,25,1,Dai hoc,17.56,Thấp,Thấp
+NV0223,Hai Phong,Y te Cong dong,Pho phong,Nam,32,9,Thac si,29.11,Trung bình,Cao
+NV0224,Hai Phong,Y te Cong dong,Pho phong,Nam,37,13,Dai hoc,32.08,Trung bình,Trung bình
+NV0225,Hai Phong,Y te Cong dong,Chuyen vien,Nam,33,8,Thac si,24.66,Trung bình,Trung bình
+NV0226,Hai Phong,Y te Cong dong,Chuyen vien,Nam,40,18,Cao dang,23.52,Trung bình,Trung bình
+NV0227,Ha Noi,Y te Cong dong,Pho giam doc,Nam,44,21,Dai hoc,58.65,Cao,Cao
+NV0228,Ha Noi,Y te Cong dong,Truong phong,Nam,22,0,Cao dang,35.07,Cao,Cao
+NV0229,Can Tho,Y te Cong dong,Nhan vien,Nam,35,13,Thac si,19.31,Thấp,Thấp
+NV0230,Da Nang,Y te Cong dong,Truong phong,Nam,24,0,Tien si,45.58,Cao,Cao
+NV0231,Da Nang,Y te Cong dong,Pho phong,Nam,40,15,Cao dang,29.05,Trung bình,Trung bình
+NV0232,Can Tho,Y te Cong dong,Nhan vien,Nu,31,9,Dai hoc,17.46,Thấp,Thấp
+NV0233,Can Tho,Y te Cong dong,Nhan vien,Nu,42,19,Thac si,24.47,Trung bình,Thấp
+NV0234,Da Nang,Y te Cong dong,Nhan vien,Nu,52,28,Dai hoc,24.08,Trung bình,Trung bình
+NV0235,Ha Noi,Y te Cong dong,Nhan vien,Nam,27,2,Dai hoc,14.02,Thấp,Thấp
+NV0236,Can Tho,Y te Cong dong,Nhan vien,Nam,40,15,Tien si,22.52,Trung bình,Trung bình
+NV0237,Ho Chi Minh,Y te Cong dong,Nhan vien,Nam,59,36,Dai hoc,26.4,Trung bình,Trung bình
+NV0238,Can Tho,Y te Cong dong,Pho phong,Nam,49,27,Tien si,43.83,Cao,Cao
+NV0239,Hai Phong,Y te Cong dong,Nhan vien,Nu,26,1,Thac si,17.58,Thấp,Thấp
+NV0240,Da Nang,Y te Cong dong,Chuyen vien,Nam,56,32,Dai hoc,30.82,Trung bình,Trung bình
+NV0241,Ha Noi,Y te Cong dong,Chuyen vien,Nu,43,19,Tien si,41.12,Cao,Cao
+NV0242,Ha Noi,Y te Cong dong,Chuyen vien,Nu,48,25,Dai hoc,29.08,Trung bình,Trung bình
+NV0243,Hai Phong,Y te Cong dong,Nhan vien,Nam,49,26,Trung cap,16.45,Thấp,Thấp
+NV0244,Ha Noi,Y te Cong dong,Nhan vien,Nu,49,25,Dai hoc,23.57,Trung bình,Trung bình
+NV0245,Can Tho,Y te Cong dong,Giam doc,Nam,50,27,Dai hoc,66.67,Cao,Cao
+NV0246,Hai Phong,Y te Cong dong,Chuyen vien,Nam,34,12,Cao dang,21.1,Thấp,Thấp
+NV0247,Da Nang,Y te Cong dong,Chuyen vien,Nam,53,28,Cao dang,30.39,Trung bình,Trung bình
+NV0248,Da Nang,Y te Cong dong,Chuyen vien,Nam,37,14,Cao dang,26.12,Trung bình,Trung bình
+NV0249,Ha Noi,Y te Cong dong,Pho phong,Nu,38,13,Dai hoc,38.75,Cao,Cao
+NV0250,Ho Chi Minh,Y te Cong dong,Pho phong,Nam,42,18,Thac si,42.21,Cao,Cao
+NV0251,Ho Chi Minh,Y te Cong dong,Nhan vien,Nam,50,26,Thac si,27.83,Trung bình,Trung bình
+NV0252,Ho Chi Minh,Y te Cong dong,Pho phong,Nu,41,18,Dai hoc,36.33,Cao,Cao
+NV0253,Hai Phong,Y te Cong dong,Nhan vien,Nu,32,7,Dai hoc,13.66,Thấp,Thấp
+NV0254,Hai Phong,Y te Cong dong,Chuyen vien,Nu,33,9,Dai hoc,23.48,Trung bình,Trung bình
+NV0255,Ho Chi Minh,Y te Cong dong,Pho phong,Nam,28,4,Tien si,47.1,Cao,Cao
+NV0256,Can Tho,Y te Cong dong,Nhan vien,Nam,46,23,Dai hoc,16.72,Thấp,Thấp
+NV0257,Hai Phong,Y te Cong dong,Chuyen vien,Nam,39,15,Cao dang,22.18,Trung bình,Trung bình
+NV0258,Can Tho,Y te Cong dong,Nhan vien,Nam,36,12,Trung cap,14.24,Thấp,Thấp
+NV0259,Hai Phong,Y te Cong dong,Giam doc,Nam,22,0,Dai hoc,52.14,Cao,Cao
+NV0260,Ha Noi,Y te Cong dong,Nhan vien,Nam,25,3,Dai hoc,15.98,Thấp,Thấp
+NV0261,Ha Noi,Y te Cong dong,Nhan vien,Nu,29,6,Dai hoc,18.33,Thấp,Thấp
+NV0262,Ha Noi,Y te Cong dong,Nhan vien,Nam,52,30,Dai hoc,23.3,Trung bình,Trung bình
+NV0263,Ho Chi Minh,Y te Cong dong,Chuyen vien,Nam,42,20,Thac si,33.78,Cao,Cao
+NV0264,Hai Phong,Y te Cong dong,Chuyen vien,Nu,47,24,Thac si,28.97,Trung bình,Trung bình
+NV0265,Ho Chi Minh,Y te Cong dong,Nhan vien,Nam,30,6,Thac si,21.41,Thấp,Thấp
+NV0266,Hai Phong,Y te Cong dong,Nhan vien,Nu,33,11,Dai hoc,15.49,Thấp,Thấp
+NV0267,Ha Noi,Y te Cong dong,Pho phong,Nam,46,24,Dai hoc,39.13,Cao,Cao
+NV0268,Ho Chi Minh,Y te Cong dong,Nhan vien,Nam,36,12,Dai hoc,18.85,Thấp,Trung bình
+NV0269,Can Tho,Y te Cong dong,Nhan vien,Nu,28,6,Dai hoc,13.36,Thấp,Thấp
+NV0270,Ha Noi,Y te Cong dong,Chuyen vien,Nam,25,0,Thac si,28.76,Trung bình,Trung bình
+NV0271,Ho Chi Minh,Y te Cong dong,Nhan vien,Nu,37,12,Thac si,23.05,Trung bình,Trung bình
+NV0272,Da Nang,Y te Cong dong,Chuyen vien,Nu,38,13,Tien si,37.0,Cao,Trung bình
+NV0273,Hai Phong,Y te Cong dong,Nhan vien,Nam,29,7,Dai hoc,16.99,Thấp,Thấp
+NV0274,Ha Noi,Y te Cong dong,Pho phong,Nam,40,15,Thac si,41.75,Cao,Cao
+NV0275,Da Nang,Y te Cong dong,Chuyen vien,Nu,24,0,Dai hoc,24.57,Trung bình,Trung bình
+NV0276,Ha Noi,Y te Cong dong,Nhan vien,Nam,32,9,Dai hoc,22.47,Trung bình,Trung bình
+NV0277,Ho Chi Minh,Y te Cong dong,Pho phong,Nam,53,28,Dai hoc,43.42,Cao,Cao
+NV0278,Can Tho,Y te Cong dong,Chuyen vien,Nu,34,9,Cao dang,19.31,Thấp,Thấp
+NV0279,Can Tho,Y te Cong dong,Truong phong,Nu,46,22,Dai hoc,38.75,Cao,Cao
+NV0280,Hai Phong,Giao duc,Nhan vien,Nam,41,19,Thac si,17.17,Thấp,Thấp
+NV0281,Ha Noi,Giao duc,Pho phong,Nu,34,11,Dai hoc,27.2,Trung bình,Trung bình
+NV0282,Da Nang,Giao duc,Chuyen vien,Nam,37,15,Trung cap,19.48,Thấp,Thấp
+NV0283,Ho Chi Minh,Giao duc,Pho giam doc,Nam,39,17,Thac si,56.7,Cao,Cao
+NV0284,Ho Chi Minh,Giao duc,Chuyen vien,Nam,32,8,Dai hoc,23.57,Trung bình,Trung bình
+NV0285,Can Tho,Giao duc,Nhan vien,Nam,22,0,Cao dang,10.65,Thấp,Thấp
+NV0286,Ho Chi Minh,Giao duc,Pho phong,Nam,47,25,Tien si,47.46,Cao,Cao
+NV0287,Ho Chi Minh,Giao duc,Chuyen vien,Nam,22,0,Thac si,23.47,Trung bình,Trung bình
+NV0288,Can Tho,Giao duc,Nhan vien,Nam,55,33,Tien si,21.37,Thấp,Thấp
+NV0289,Ho Chi Minh,Giao duc,Truong phong,Nam,32,9,Dai hoc,36.14,Cao,Cao
+NV0290,Ha Noi,Giao duc,Chuyen vien,Nam,52,28,Dai hoc,25.3,Trung bình,Trung bình
+NV0291,Can Tho,Giao duc,Nhan vien,Nam,42,19,Dai hoc,14.4,Thấp,Thấp
+NV0292,Ho Chi Minh,Giao duc,Nhan vien,Nam,39,15,Cao dang,15.25,Thấp,Thấp
+NV0293,Hai Phong,Giao duc,Giam doc,Nam,32,7,Dai hoc,48.98,Cao,Cao
+NV0294,Ho Chi Minh,Giao duc,Chuyen vien,Nam,34,12,Dai hoc,22.54,Trung bình,Trung bình
+NV0295,Ho Chi Minh,Giao duc,Nhan vien,Nam,40,15,Dai hoc,16.29,Thấp,Thấp
+NV0296,Hai Phong,Giao duc,Chuyen vien,Nu,37,13,Dai hoc,18.83,Thấp,Thấp
+NV0297,Can Tho,Giao duc,Chuyen vien,Nu,26,4,Dai hoc,18.42,Thấp,Thấp
+NV0298,Ha Noi,Giao duc,Pho giam doc,Nu,46,24,Dai hoc,50.29,Cao,Cao
+NV0299,Ho Chi Minh,Giao duc,Nhan vien,Nam,29,4,Dai hoc,15.18,Thấp,Thấp
+NV0300,Da Nang,Giao duc,Chuyen vien,Nam,39,17,Dai hoc,21.82,Trung bình,Trung bình
+NV0301,Ha Noi,Giao duc,Chuyen vien,Nam,42,20,Tien si,31.14,Trung bình,Trung bình
+NV0302,Ha Noi,Giao duc,Chuyen vien,Nam,22,0,Cao dang,17.64,Thấp,Thấp
+NV0303,Ho Chi Minh,Giao duc,Pho giam doc,Nam,51,28,Thac si,61.45,Cao,Cao
+NV0304,Da Nang,Giao duc,Chuyen vien,Nam,49,26,Dai hoc,23.09,Trung bình,Trung bình
+NV0305,Can Tho,Giao duc,Truong phong,Nu,34,10,Dai hoc,29.22,Trung bình,Trung bình
+NV0306,Can Tho,Giao duc,Chuyen vien,Nam,51,26,Dai hoc,24.8,Trung bình,Trung bình
+NV0307,Ho Chi Minh,Giao duc,Truong phong,Nu,40,17,Dai hoc,35.94,Cao,Cao
+NV0308,Da Nang,Giao duc,Nhan vien,Nam,47,24,Thac si,20.48,Thấp,Thấp
+NV0309,Can Tho,Giao duc,Chuyen vien,Nam,38,16,Dai hoc,19.92,Thấp,Thấp
+NV0310,Da Nang,Giao duc,Nhan vien,Nam,22,0,Thac si,14.52,Thấp,Thấp
+NV0311,Da Nang,Giao duc,Nhan vien,Nu,49,27,Cao dang,15.63,Thấp,Thấp
+NV0312,Ho Chi Minh,Giao duc,Nhan vien,Nam,43,21,Dai hoc,15.64,Thấp,Thấp
+NV0313,Hai Phong,Giao duc,Nhan vien,Nu,22,0,Thac si,13.55,Thấp,Thấp
+NV0314,Can Tho,Giao duc,Chuyen vien,Nam,39,17,Dai hoc,21.1,Thấp,Thấp
+NV0315,Ha Noi,Giao duc,Chuyen vien,Nam,40,18,Thac si,28.25,Trung bình,Trung bình
+NV0316,Can Tho,Giao duc,Pho phong,Nu,43,19,Tien si,34.91,Cao,Trung bình
+NV0317,Hai Phong,Giao duc,Pho phong,Nam,31,6,Dai hoc,23.65,Trung bình,Trung bình
+NV0318,Ho Chi Minh,Giao duc,Pho giam doc,Nu,28,3,Thac si,49.62,Cao,Cao
+NV0319,Da Nang,Giao duc,Nhan vien,Nam,32,8,Tien si,20.6,Thấp,Thấp
+NV0320,Hai Phong,Giao duc,Pho phong,Nu,49,25,Dai hoc,27.38,Trung bình,Trung bình
+NV0321,Ho Chi Minh,Giao duc,Chuyen vien,Nam,27,3,Thac si,23.84,Trung bình,Trung bình
+NV0322,Hai Phong,Giao duc,Chuyen vien,Nu,37,15,Trung cap,16.43,Thấp,Thấp
+NV0323,Hai Phong,Giao duc,Chuyen vien,Nam,31,6,Dai hoc,19.36,Thấp,Thấp
+NV0324,Ha Noi,Giao duc,Giam doc,Nu,32,8,Trung cap,46.97,Cao,Cao
+NV0325,Hai Phong,Giao duc,Chuyen vien,Nam,39,15,Dai hoc,20.06,Thấp,Thấp
+NV0326,Can Tho,Giao duc,Chuyen vien,Nam,36,12,Dai hoc,18.1,Thấp,Thấp
+NV0327,Hai Phong,Giao duc,Pho phong,Nu,22,0,Cao dang,20.71,Thấp,Thấp
+NV0328,Can Tho,Giao duc,Nhan vien,Nam,47,23,Dai hoc,16.19,Thấp,Thấp
+NV0329,Da Nang,Giao duc,Truong phong,Nam,49,27,Dai hoc,36.66,Cao,Cao
+NV0330,Hai Phong,Giao duc,Chuyen vien,Nam,30,6,Dai hoc,19.03,Thấp,Thấp
+NV0331,Can Tho,Giao duc,Chuyen vien,Nu,22,0,Thac si,21.42,Thấp,Thấp
+NV0332,Can Tho,Giao duc,Chuyen vien,Nam,30,6,Dai hoc,18.82,Thấp,Thấp
+NV0333,Da Nang,Giao duc,Truong phong,Nam,29,7,Dai hoc,30.35,Trung bình,Trung bình
+NV0334,Ho Chi Minh,Giao duc,Nhan vien,Nam,46,24,Tien si,23.99,Trung bình,Trung bình
+NV0335,Ho Chi Minh,Giao duc,Nhan vien,Nu,48,24,Tien si,24.23,Trung bình,Trung bình
+NV0336,Can Tho,Giao duc,Nhan vien,Nu,45,23,Thac si,32.68,Cao,Thấp
+NV0337,Hai Phong,Giao duc,Pho phong,Nam,31,6,Thac si,26.63,Trung bình,Trung bình
+NV0338,Da Nang,Giao duc,Nhan vien,Nu,22,0,Dai hoc,12.96,Thấp,Thấp
+NV0339,Da Nang,Giao duc,Nhan vien,Nam,50,26,Thac si,18.45,Thấp,Thấp
+NV0340,Ho Chi Minh,Giao duc,Truong phong,Nu,44,19,Thac si,44.81,Cao,Cao
+NV0341,Hai Phong,Giao duc,Chuyen vien,Nu,62,40,Dai hoc,23.02,Trung bình,Thấp
+NV0342,Ha Noi,Giao duc,Nhan vien,Nam,40,18,Dai hoc,16.11,Thấp,Thấp
+NV0343,Can Tho,Giao duc,Nhan vien,Nu,44,19,Trung cap,11.77,Thấp,Thấp
+NV0344,Can Tho,Giao duc,Giam doc,Nam,35,10,Thac si,54.83,Cao,Cao
+NV0345,Da Nang,Giao duc,Giam doc,Nu,36,14,Cao dang,46.89,Cao,Cao
+NV0346,Hai Phong,Giao duc,Nhan vien,Nam,29,7,Dai hoc,28.32,Trung bình,Thấp
+NV0347,Can Tho,Giao duc,Chuyen vien,Nu,44,19,Dai hoc,20.74,Thấp,Thấp
+NV0348,Hai Phong,Giao duc,Truong phong,Nam,36,12,Cao dang,26.02,Trung bình,Cao
+NV0349,Ho Chi Minh,Giao duc,Chuyen vien,Nam,59,35,Tien si,38.66,Cao,Cao
+NV0350,Da Nang,Giao duc,Nhan vien,Nu,46,24,Thac si,18.84,Thấp,Thấp
+NV0351,Hai Phong,Giao duc,Nhan vien,Nam,49,25,Tien si,21.46,Thấp,Thấp
+NV0352,Ho Chi Minh,Giao duc,Chuyen vien,Nu,42,17,Dai hoc,24.73,Trung bình,Trung bình
+NV0353,Ha Noi,Giao duc,Nhan vien,Nam,31,8,Thac si,19.26,Thấp,Thấp
+NV0354,Ha Noi,Giao duc,Nhan vien,Nam,36,12,Dai hoc,14.44,Thấp,Thấp
+NV0355,Da Nang,Giao duc,Nhan vien,Nu,22,0,Tien si,18.27,Thấp,Thấp
+NV0356,Da Nang,Giao duc,Pho giam doc,Nu,22,0,Tien si,49.69,Cao,Cao
+NV0357,Ha Noi,Giao duc,Nhan vien,Nu,43,19,Dai hoc,16.32,Thấp,Thấp
+NV0358,Ha Noi,Giao duc,Nhan vien,Nu,48,25,Thac si,20.17,Thấp,Thấp
+NV0359,Ho Chi Minh,Giao duc,Chuyen vien,Nam,52,29,Dai hoc,27.43,Trung bình,Trung bình
+NV0360,Can Tho,Giao duc,Pho phong,Nu,44,19,Thac si,27.94,Trung bình,Trung bình
+NV0361,Da Nang,Giao duc,Chuyen vien,Nam,32,7,Thac si,20.65,Thấp,Thấp
+NV0362,Da Nang,Giao duc,Nhan vien,Nu,65,41,Dai hoc,16.57,Thấp,Thấp
+NV0363,Da Nang,Giao duc,Pho phong,Nam,22,0,Thac si,26.4,Trung bình,Trung bình
+NV0364,Da Nang,Giao duc,Chuyen vien,Nam,29,7,Dai hoc,20.37,Thấp,Thấp
+NV0365,Hai Phong,Giao duc,Nhan vien,Nam,42,20,Dai hoc,16.86,Thấp,Thấp
+NV0366,Can Tho,Giao duc,Nhan vien,Nam,52,28,Dai hoc,14.67,Thấp,Thấp
+NV0367,Hai Phong,Giao duc,Nhan vien,Nam,45,22,Dai hoc,13.12,Thấp,Thấp
+NV0368,Da Nang,Giao duc,Nhan vien,Nam,50,25,Trung cap,13.37,Thấp,Thấp
+NV0369,Ha Noi,Giao duc,Pho phong,Nu,22,0,Dai hoc,27.24,Trung bình,Trung bình
+NV0370,Hai Phong,Giao duc,Nhan vien,Nu,31,8,Dai hoc,13.38,Thấp,Thấp
+NV0371,Can Tho,Giao duc,Nhan vien,Nam,50,28,Thac si,18.59,Thấp,Thấp
+NV0372,Hai Phong,Giao duc,Truong phong,Nu,33,10,Dai hoc,30.44,Trung bình,Trung bình
+NV0373,Hai Phong,Giao duc,Chuyen vien,Nam,34,10,Dai hoc,17.77,Thấp,Thấp
+NV0374,Ho Chi Minh,Giao duc,Nhan vien,Nam,34,12,Dai hoc,19.5,Thấp,Thấp
+NV0375,Hai Phong,Giao duc,Pho phong,Nu,45,21,Dai hoc,28.05,Trung bình,Trung bình
+NV0376,Da Nang,Giao duc,Truong phong,Nu,33,10,Thac si,37.31,Cao,Cao
+NV0377,Can Tho,Giao duc,Nhan vien,Nu,42,17,Thac si,17.03,Thấp,Thấp
+NV0378,Ho Chi Minh,Giao duc,Chuyen vien,Nam,42,17,Tien si,76.1,Cao,Cao
+NV0379,Ha Noi,Giao duc,Nhan vien,Nu,38,15,Dai hoc,19.95,Thấp,Thấp
+NV0380,Ho Chi Minh,Giao duc,Nhan vien,Nam,27,2,Thac si,17.48,Thấp,Thấp
+NV0381,Da Nang,Giao duc,Nhan vien,Nu,43,18,Dai hoc,16.55,Thấp,Thấp
+NV0382,Hai Phong,Giao duc,Pho phong,Nam,42,19,Thac si,30.2,Trung bình,Trung bình
+NV0383,Can Tho,Giao duc,Nhan vien,Nam,37,15,Dai hoc,13.47,Thấp,Thấp
+NV0384,Ho Chi Minh,Giao duc,Nhan vien,Nu,23,1,Dai hoc,15.82,Thấp,Thấp
+NV0385,Hai Phong,Giao duc,Pho phong,Nam,32,10,Dai hoc,22.95,Trung bình,Trung bình
+NV0386,Da Nang,Giao duc,Chuyen vien,Nu,42,20,Tien si,29.28,Trung bình,Trung bình
+NV0387,Ho Chi Minh,Giao duc,Chuyen vien,Nam,41,19,Thac si,28.69,Trung bình,Trung bình
+NV0388,Da Nang,Giao duc,Chuyen vien,Nam,39,16,Dai hoc,20.27,Thấp,Thấp
+NV0389,Ha Noi,Giao duc,Nhan vien,Nu,40,16,Cao dang,13.98,Thấp,Thấp
+NV0390,Can Tho,Giao duc,Nhan vien,Nu,52,29,Dai hoc,16.93,Thấp,Thấp
+NV0391,Da Nang,Giao duc,Nhan vien,Nu,46,24,Dai hoc,17.97,Thấp,Thấp
+NV0392,Can Tho,Giao duc,Nhan vien,Nu,35,12,Dai hoc,13.73,Thấp,Thấp
+NV0393,Ho Chi Minh,Giao duc,Nhan vien,Nam,22,0,Tien si,20.8,Thấp,Thấp
+NV0394,Ha Noi,Giao duc,Pho phong,Nu,44,21,Trung cap,25.13,Trung bình,Trung bình
+NV0395,Da Nang,Giao duc,Nhan vien,Nam,41,16,Dai hoc,15.44,Thấp,Thấp
+NV0396,Can Tho,Giao duc,Nhan vien,Nu,25,0,Dai hoc,12.79,Thấp,Thấp
+NV0397,Can Tho,Giao duc,Truong phong,Nam,30,8,Cao dang,25.31,Trung bình,Trung bình
+NV0398,Ha Noi,Giao duc,Nhan vien,Nu,54,31,Dai hoc,19.93,Thấp,Thấp
+NV0399,Da Nang,Giao duc,Truong phong,Nam,47,23,Dai hoc,34.35,Cao,Cao
+NV0400,Da Nang,Giao duc,Pho phong,Nu,24,0,Dai hoc,22.99,Trung bình,Trung bình
+NV0401,Hai Phong,Giao duc,Nhan vien,Nu,35,13,Thac si,17.79,Thấp,Thấp
+NV0402,Can Tho,Giao duc,Truong phong,Nam,41,18,Thac si,35.13,Cao,Cao
+NV0403,Ho Chi Minh,Giao duc,Chuyen vien,Nam,22,0,Dai hoc,22.88,Trung bình,Trung bình
+NV0404,Da Nang,Giao duc,Nhan vien,Nam,25,2,Cao dang,13.18,Thấp,Thấp
+NV0405,Can Tho,Giao duc,Pho phong,Nu,39,14,Dai hoc,24.74,Trung bình,Trung bình
+NV0406,Can Tho,Giao duc,Nhan vien,Nam,65,43,Thac si,21.16,Thấp,Thấp
+NV0407,Hai Phong,Giao duc,Truong phong,Nam,26,3,Dai hoc,26.35,Trung bình,Trung bình
+NV0408,Hai Phong,Giao duc,Nhan vien,Nam,39,16,Dai hoc,17.91,Thấp,Thấp
+NV0409,Can Tho,Giao duc,Truong phong,Nu,34,11,Dai hoc,31.12,Trung bình,Trung bình
+NV0410,Can Tho,Giao duc,Chuyen vien,Nam,39,16,Dai hoc,21.52,Thấp,Thấp
+NV0411,Ha Noi,Giao duc,Chuyen vien,Nu,41,17,Dai hoc,22.37,Trung bình,Trung bình
+NV0412,Da Nang,Giao duc,Chuyen vien,Nam,42,18,Dai hoc,23.34,Trung bình,Trung bình
+NV0413,Da Nang,Giao duc,Chuyen vien,Nu,52,30,Dai hoc,23.04,Trung bình,Trung bình
+NV0414,Ha Noi,Giao duc,Truong phong,Nam,39,17,Cao dang,34.23,Cao,Cao
+NV0415,Ha Noi,Giao duc,Nhan vien,Nam,40,16,Dai hoc,16.08,Thấp,Thấp
+NV0416,Ho Chi Minh,Giao duc,Chuyen vien,Nu,42,18,Dai hoc,25.73,Trung bình,Trung bình
+NV0417,Can Tho,Giao duc,Pho phong,Nu,47,22,Thac si,31.49,Trung bình,Trung bình
+NV0418,Da Nang,Giao duc,Truong phong,Nam,40,18,Dai hoc,31.58,Trung bình,Cao
+NV0419,Da Nang,Giao duc,Truong phong,Nam,55,32,Tien si,49.68,Cao,Cao
+NV0420,Can Tho,Giao duc,Nhan vien,Nam,44,19,Dai hoc,14.79,Thấp,Thấp
+NV0421,Hai Phong,Giao duc,Nhan vien,Nu,37,13,Dai hoc,13.27,Thấp,Thấp
+NV0422,Can Tho,Giao duc,Nhan vien,Nam,46,22,Tien si,21.23,Thấp,Thấp
+NV0423,Ho Chi Minh,Giao duc,Truong phong,Nam,30,5,Dai hoc,34.83,Cao,Cao
+NV0424,Ha Noi,Giao duc,Pho phong,Nam,22,0,Dai hoc,26.11,Trung bình,Trung bình
+NV0425,Can Tho,Giao duc,Pho phong,Nu,33,8,Dai hoc,22.67,Trung bình,Trung bình
+NV0426,Da Nang,Giao duc,Nhan vien,Nam,43,21,Dai hoc,16.22,Thấp,Thấp
+NV0427,Hai Phong,Giao duc,Chuyen vien,Nu,51,29,Dai hoc,20.19,Thấp,Thấp
+NV0428,Can Tho,Giao duc,Chuyen vien,Nu,41,18,Thac si,24.65,Trung bình,Trung bình
+NV0429,Ha Noi,Giao duc,Truong phong,Nu,53,31,Dai hoc,38.61,Cao,Cao
+NV0430,Ho Chi Minh,Giao duc,Chuyen vien,Nam,36,13,Dai hoc,25.2,Trung bình,Trung bình
+NV0431,Hai Phong,Giao duc,Nhan vien,Nu,45,22,Thac si,18.24,Thấp,Thấp
+NV0432,Ho Chi Minh,Giao duc,Pho phong,Nam,41,16,Thac si,34.02,Cao,Cao
+NV0433,Da Nang,Giao duc,Chuyen vien,Nam,33,11,Thac si,25.19,Trung bình,Trung bình
+NV0434,Hai Phong,Giao duc,Nhan vien,Nam,49,24,Thac si,35.37,Cao,Thấp
+NV0435,Hai Phong,Giao duc,Chuyen vien,Nam,35,12,Dai hoc,20.68,Thấp,Thấp
+NV0436,Ha Noi,Giao duc,Nhan vien,Nu,30,5,Dai hoc,14.53,Thấp,Thấp
+NV0437,Hai Phong,Giao duc,Chuyen vien,Nam,31,9,Thac si,21.47,Thấp,Thấp
+NV0438,Da Nang,Giao duc,Pho phong,Nu,48,24,Tien si,39.41,Cao,Cao
+NV0439,Da Nang,Giao duc,Chuyen vien,Nam,34,11,Thac si,19.72,Thấp,Thấp
+NV0440,Da Nang,Giao duc,Chuyen vien,Nu,33,10,Dai hoc,21.29,Thấp,Thấp
+NV0441,Hai Phong,Giao duc,Nhan vien,Nam,39,16,Dai hoc,14.39,Thấp,Thấp
+NV0442,Can Tho,Giao duc,Chuyen vien,Nam,24,1,Dai hoc,45.96,Cao,Cao
+NV0443,Da Nang,Giao duc,Chuyen vien,Nam,57,34,Dai hoc,23.83,Trung bình,Trung bình
+NV0444,Hai Phong,Giao duc,Chuyen vien,Nu,42,19,Dai hoc,21.82,Trung bình,Trung bình
+NV0445,Can Tho,Giao duc,Nhan vien,Nam,29,4,Dai hoc,12.26,Thấp,Thấp
+NV0446,Da Nang,Giao duc,Pho phong,Nam,44,19,Thac si,31.06,Trung bình,Trung bình
+NV0447,Hai Phong,Giao duc,Nhan vien,Nu,40,15,Tien si,19.26,Thấp,Thấp
+NV0448,Can Tho,Giao duc,Nhan vien,Nam,35,12,Dai hoc,12.5,Thấp,Thấp
+NV0449,Ha Noi,Giao duc,Chuyen vien,Nam,22,0,Dai hoc,19.46,Thấp,Thấp
+NV0450,Can Tho,Giao duc,Nhan vien,Nu,23,1,Cao dang,9.55,Thấp,Thấp
+NV0451,Ha Noi,Giao duc,Truong phong,Nam,37,13,Thac si,39.86,Cao,Cao
+NV0452,Ha Noi,Giao duc,Nhan vien,Nam,41,16,Dai hoc,15.38,Thấp,Thấp
+NV0453,Ha Noi,Giao duc,Chuyen vien,Nu,36,14,Dai hoc,22.06,Trung bình,Thấp
+NV0454,Can Tho,Giao duc,Chuyen vien,Nu,33,9,Cao dang,17.76,Thấp,Thấp
+NV0455,Can Tho,Giao duc,Pho phong,Nam,22,0,Dai hoc,23.91,Trung bình,Trung bình
+NV0456,Ho Chi Minh,Giao duc,Truong phong,Nu,22,0,Dai hoc,31.78,Trung bình,Trung bình
+NV0457,Hai Phong,Giao duc,Pho giam doc,Nu,40,18,Dai hoc,39.3,Cao,Cao
+NV0458,Can Tho,Giao duc,Chuyen vien,Nu,52,29,Cao dang,18.47,Thấp,Thấp
+NV0459,Da Nang,Giao duc,Nhan vien,Nam,42,19,Dai hoc,14.95,Thấp,Thấp
+NV0460,Ho Chi Minh,Giao duc,Chuyen vien,Nu,34,10,Thac si,27.36,Trung bình,Trung bình
+NV0461,Ho Chi Minh,Giao duc,Nhan vien,Nam,39,14,Dai hoc,15.04,Thấp,Thấp
+NV0462,Ha Noi,Giao duc,Nhan vien,Nu,51,28,Dai hoc,19.13,Thấp,Thấp
+NV0463,Ha Noi,Giao duc,Nhan vien,Nam,45,21,Tien si,23.58,Trung bình,Thấp
+NV0464,Ho Chi Minh,Giao duc,Chuyen vien,Nu,51,27,Dai hoc,27.31,Trung bình,Trung bình
+NV0465,Hai Phong,Giao duc,Pho phong,Nu,58,35,Dai hoc,29.67,Trung bình,Trung bình
+NV0466,Can Tho,Giao duc,Chuyen vien,Nu,53,31,Cao dang,19.97,Thấp,Thấp
+NV0467,Can Tho,Giao duc,Chuyen vien,Nu,30,5,Trung cap,15.78,Thấp,Thấp
+NV0468,Ho Chi Minh,Giao duc,Nhan vien,Nam,40,16,Thac si,20.53,Thấp,Thấp
+NV0469,Da Nang,Giao duc,Pho phong,Nu,40,18,Dai hoc,25.9,Trung bình,Trung bình
+NV0470,Ha Noi,Giao duc,Nhan vien,Nam,33,8,Thac si,19.64,Thấp,Thấp
+NV0471,Ho Chi Minh,Giao duc,Nhan vien,Nam,50,27,Thac si,23.88,Trung bình,Trung bình
+NV0472,Hai Phong,Giao duc,Truong phong,Nu,29,5,Dai hoc,29.67,Trung bình,Trung bình
+NV0473,Ho Chi Minh,Giao duc,Pho phong,Nu,27,2,Dai hoc,25.91,Trung bình,Trung bình
+NV0474,Ho Chi Minh,Giao duc,Nhan vien,Nu,33,8,Dai hoc,14.76,Thấp,Thấp
+NV0475,Can Tho,Giao duc,Nhan vien,Nam,31,7,Dai hoc,10.4,Thấp,Thấp
+NV0476,Ha Noi,Giao duc,Chuyen vien,Nu,24,0,Tien si,28.05,Trung bình,Trung bình
+NV0477,Ho Chi Minh,Giao duc,Pho phong,Nam,44,21,Thac si,36.1,Cao,Cao
+NV0478,Can Tho,Giao duc,Nhan vien,Nu,49,27,Dai hoc,13.86,Thấp,Thấp
+NV0479,Hai Phong,Giao duc,Pho giam doc,Nam,40,17,Thac si,48.58,Cao,Cao
+NV0480,Ho Chi Minh,Cong an,Nhan vien,Nam,39,17,Trung cap,18.17,Thấp,Thấp
+NV0481,Da Nang,Cong an,Nhan vien,Nu,40,16,Thac si,27.07,Trung bình,Trung bình
+NV0482,Can Tho,Cong an,Chuyen vien,Nam,42,20,Cao dang,26.81,Trung bình,Trung bình
+NV0483,Da Nang,Cong an,Nhan vien,Nu,53,28,Dai hoc,24.49,Trung bình,Trung bình
+NV0484,Ha Noi,Cong an,Nhan vien,Nu,41,19,Thac si,30.91,Trung bình,Trung bình
+NV0485,Ha Noi,Cong an,Nhan vien,Nam,33,8,Trung cap,17.83,Thấp,Thấp
+NV0486,Hai Phong,Cong an,Nhan vien,Nu,42,19,Thac si,19.69,Thấp,Thấp
+NV0487,Da Nang,Cong an,Nhan vien,Nam,49,27,Dai hoc,21.62,Trung bình,Trung bình
+NV0488,Hai Phong,Cong an,Truong phong,Nu,32,10,Dai hoc,38.26,Cao,Cao
+NV0489,Hai Phong,Cong an,Pho phong,Nam,36,13,Trung cap,27.74,Trung bình,Trung bình
+NV0490,Da Nang,Cong an,Chuyen vien,Nu,38,15,Thac si,34.4,Cao,Cao
+NV0491,Da Nang,Cong an,Nhan vien,Nu,38,14,Dai hoc,20.09,Thấp,Thấp
+NV0492,Can Tho,Cong an,Chuyen vien,Nu,22,0,Tien si,34.61,Cao,Trung bình
+NV0493,Ha Noi,Cong an,Pho phong,Nam,28,5,Dai hoc,35.72,Cao,Cao
+NV0494,Can Tho,Cong an,Truong phong,Nam,22,0,Tien si,49.96,Cao,Cao
+NV0495,Ha Noi,Cong an,Nhan vien,Nu,51,27,Cao dang,26.57,Trung bình,Trung bình
+NV0496,Hai Phong,Cong an,Nhan vien,Nam,45,23,Thac si,62.77,Cao,Cao
+NV0497,Can Tho,Cong an,Nhan vien,Nam,36,13,Dai hoc,19.46,Thấp,Thấp
+NV0498,Ha Noi,Cong an,Nhan vien,Nu,35,11,Thac si,25.07,Trung bình,Trung bình
+NV0499,Can Tho,Cong an,Pho phong,Nam,42,17,Thac si,39.23,Cao,Cao
+NV0500,Da Nang,Cong an,Chuyen vien,Nam,36,13,Cao dang,22.92,Trung bình,Trung bình
+NV0501,Da Nang,Cong an,Nhan vien,Nu,36,12,Dai hoc,13.67,Thấp,Thấp
+NV0502,Ho Chi Minh,Cong an,Nhan vien,Nu,47,24,Cao dang,59.48,Cao,Cao
+NV0503,Ha Noi,Cong an,Chuyen vien,Nam,44,21,Tien si,44.05,Cao,Cao
+NV0504,Ha Noi,Cong an,Nhan vien,Nu,32,8,Dai hoc,50.72,Cao,Cao
+NV0505,Ho Chi Minh,Cong an,Pho phong,Nu,37,12,Dai hoc,41.64,Cao,Cao
+NV0506,Ha Noi,Cong an,Nhan vien,Nam,27,3,Cao dang,21.01,Thấp,Thấp
+NV0507,Can Tho,Cong an,Nhan vien,Nam,42,20,Dai hoc,21.0,Thấp,Thấp
+NV0508,Ha Noi,Cong an,Nhan vien,Nam,22,0,Dai hoc,18.34,Thấp,Trung bình
+NV0509,Hai Phong,Cong an,Nhan vien,Nu,46,22,Dai hoc,23.06,Trung bình,Trung bình
+NV0510,Ha Noi,Cong an,Nhan vien,Nam,43,21,Cao dang,21.41,Thấp,Thấp
+NV0511,Ha Noi,Cong an,Nhan vien,Nam,37,13,Thac si,24.73,Trung bình,Trung bình
+NV0512,Can Tho,Cong an,Giam doc,Nu,34,10,Cao dang,60.12,Cao,Cao
+NV0513,Ho Chi Minh,Cong an,Truong phong,Nam,28,6,Dai hoc,48.54,Cao,Cao
+NV0514,Ha Noi,Cong an,Nhan vien,Nam,40,15,Tien si,23.65,Trung bình,Trung bình
+NV0515,Ho Chi Minh,Cong an,Pho phong,Nam,34,11,Dai hoc,44.95,Cao,Cao
+NV0516,Hai Phong,Cong an,Chuyen vien,Nam,31,9,Thac si,68.97,Cao,Cao
+NV0517,Ho Chi Minh,Cong an,Nhan vien,Nam,43,21,Thac si,26.14,Trung bình,Trung bình
+NV0518,Can Tho,Cong an,Truong phong,Nam,32,8,Thac si,44.6,Cao,Cao
+NV0519,Ho Chi Minh,Cong an,Pho phong,Nu,44,22,Dai hoc,45.32,Cao,Cao
+NV0520,Hai Phong,Cong an,Nhan vien,Nu,34,11,Trung cap,15.48,Thấp,Thấp
+NV0521,Ha Noi,Cong an,Nhan vien,Nu,28,5,Trung cap,17.1,Thấp,Thấp
+NV0522,Can Tho,Cong an,Nhan vien,Nam,44,19,Dai hoc,22.36,Trung bình,Trung bình
+NV0523,Ha Noi,Cong an,Pho phong,Nam,39,17,Trung cap,37.69,Cao,Cao
+NV0524,Hai Phong,Cong an,Chuyen vien,Nu,44,19,Dai hoc,27.91,Trung bình,Trung bình
+NV0525,Hai Phong,Cong an,Giam doc,Nu,44,19,Dai hoc,73.76,Cao,Cao
+NV0526,Hai Phong,Cong an,Nhan vien,Nam,44,19,Cao dang,15.99,Thấp,Thấp
+NV0527,Can Tho,Cong an,Nhan vien,Nam,44,20,Cao dang,22.94,Trung bình,Thấp
+NV0528,Can Tho,Cong an,Pho giam doc,Nu,35,10,Dai hoc,48.91,Cao,Cao
+NV0529,Hai Phong,Cong an,Truong phong,Nu,25,2,Cao dang,33.48,Cao,Cao
+NV0530,Can Tho,Cong an,Truong phong,Nu,29,7,Dai hoc,39.05,Cao,Cao
+NV0531,Da Nang,Cong an,Giam doc,Nam,35,11,Cao dang,62.85,Cao,Cao
+NV0532,Da Nang,Cong an,Giam doc,Nam,50,27,Dai hoc,80.82,Cao,Trung bình
+NV0533,Can Tho,Cong an,Chuyen vien,Nu,30,6,Thac si,27.3,Trung bình,Trung bình
+NV0534,Can Tho,Cong an,Nhan vien,Nu,43,20,Tien si,27.7,Trung bình,Trung bình
+NV0535,Hai Phong,Cong an,Pho phong,Nam,33,11,Thac si,35.12,Cao,Cao
+NV0536,Ha Noi,Cong an,Nhan vien,Nam,28,6,Dai hoc,18.45,Thấp,Thấp
+NV0537,Da Nang,Cong an,Nhan vien,Nu,22,0,Dai hoc,18.62,Thấp,Thấp
+NV0538,Da Nang,Cong an,Chuyen vien,Nu,29,6,Dai hoc,24.12,Trung bình,Trung bình
+NV0539,Can Tho,Cong an,Chuyen vien,Nu,51,29,Tien si,37.15,Cao,Cao
+NV0540,Can Tho,Cong an,Pho phong,Nam,34,12,Thac si,38.02,Cao,Cao
+NV0541,Can Tho,Cong an,Giam doc,Nam,35,11,Dai hoc,68.15,Cao,Cao
+NV0542,Ha Noi,Cong an,Pho phong,Nu,37,14,Dai hoc,41.44,Cao,Cao
+NV0543,Da Nang,Cong an,Nhan vien,Nu,26,2,Dai hoc,14.31,Thấp,Thấp
+NV0544,Da Nang,Cong an,Nhan vien,Nu,57,34,Dai hoc,22.25,Trung bình,Trung bình
+NV0545,Ho Chi Minh,Cong an,Pho phong,Nu,37,13,Dai hoc,39.24,Cao,Cao
+NV0546,Ho Chi Minh,Cong an,Truong phong,Nam,26,4,Dai hoc,46.5,Cao,Cao
+NV0547,Ha Noi,Cong an,Nhan vien,Nu,22,0,Dai hoc,22.01,Trung bình,Trung bình
+NV0548,Ho Chi Minh,Cong an,Pho phong,Nam,30,6,Thac si,44.36,Cao,Cao
+NV0549,Ha Noi,Cong an,Chuyen vien,Nam,23,0,Dai hoc,27.75,Trung bình,Trung bình
+NV0550,Ha Noi,Cong an,Truong phong,Nam,43,19,Thac si,57.17,Cao,Cao
+NV0551,Can Tho,Cong an,Nhan vien,Nam,42,18,Tien si,49.27,Cao,Trung bình
+NV0552,Can Tho,Cong an,Nhan vien,Nu,31,7,Dai hoc,16.75,Thấp,Thấp
+NV0553,Ha Noi,Cong an,Nhan vien,Nu,35,13,Tien si,32.14,Trung bình,Trung bình
+NV0554,Da Nang,Cong an,Nhan vien,Nu,22,0,Cao dang,19.11,Thấp,Thấp
+NV0555,Ha Noi,Cong an,Pho giam doc,Nu,22,0,Thac si,67.95,Cao,Cao
+NV0556,Da Nang,Cong an,Chuyen vien,Nu,25,0,Thac si,29.68,Trung bình,Trung bình
+NV0557,Da Nang,Cong an,Nhan vien,Nam,32,10,Trung cap,17.39,Thấp,Thấp
+NV0558,Hai Phong,Cong an,Pho phong,Nam,36,14,Tien si,46.02,Cao,Cao
+NV0559,Ha Noi,Cong an,Nhan vien,Nam,30,8,Dai hoc,21.41,Thấp,Thấp
+NV0560,Ho Chi Minh,Cong an,Giam doc,Nu,39,17,Dai hoc,81.56,Cao,Cao
+NV0561,Ho Chi Minh,Cong an,Chuyen vien,Nam,37,14,Thac si,37.8,Cao,Cao
+NV0562,Da Nang,Cong an,Nhan vien,Nu,47,23,Thac si,22.57,Trung bình,Trung bình
+NV0563,Ho Chi Minh,Cong an,Chuyen vien,Nam,39,14,Tien si,45.82,Cao,Cao
+NV0564,Hai Phong,Cong an,Chuyen vien,Nam,42,19,Dai hoc,27.2,Trung bình,Trung bình
+NV0565,Can Tho,Cong an,Nhan vien,Nam,29,5,Thac si,16.85,Thấp,Thấp
+NV0566,Hai Phong,Cong an,Pho phong,Nam,22,0,Dai hoc,51.69,Cao,Cao
+NV0567,Can Tho,Cong an,Truong phong,Nam,50,26,Cao dang,42.91,Cao,Cao
+NV0568,Da Nang,Cong an,Pho giam doc,Nam,50,28,Dai hoc,59.19,Cao,Cao
+NV0569,Can Tho,Cong an,Nhan vien,Nu,27,2,Thac si,18.74,Thấp,Thấp
+NV0570,Hai Phong,Cong an,Chuyen vien,Nu,32,7,Thac si,26.64,Trung bình,Trung bình
+NV0571,Hai Phong,Cong an,Chuyen vien,Nu,26,4,Dai hoc,25.53,Trung bình,Trung bình
+NV0572,Da Nang,Cong an,Nhan vien,Nu,36,11,Dai hoc,15.97,Thấp,Thấp
+NV0573,Hai Phong,Cong an,Pho phong,Nam,38,16,Dai hoc,32.33,Cao,Cao
+NV0574,Hai Phong,Cong an,Nhan vien,Nam,28,5,Trung cap,16.62,Thấp,Thấp
+NV0575,Hai Phong,Cong an,Nhan vien,Nam,31,7,Dai hoc,18.57,Thấp,Thấp
+NV0576,Hai Phong,Cong an,Chuyen vien,Nam,24,2,Thac si,30.12,Trung bình,Trung bình
+NV0577,Ha Noi,Cong an,Truong phong,Nu,42,19,Tien si,72.91,Cao,Cao
+NV0578,Ha Noi,Cong an,Nhan vien,Nam,32,10,Dai hoc,24.84,Trung bình,Trung bình
+NV0579,Ho Chi Minh,Cong an,Chuyen vien,Nam,23,0,Trung cap,24.86,Trung bình,Trung bình
+NV0580,Can Tho,Cong an,Chuyen vien,Nu,48,23,Dai hoc,29.97,Trung bình,Trung bình
+NV0581,Hai Phong,Cong an,Chuyen vien,Nam,57,34,Thac si,89.6,Cao,Cao
+NV0582,Ho Chi Minh,Cong an,Nhan vien,Nu,35,11,Tien si,32.1,Trung bình,Trung bình
+NV0583,Hai Phong,Cong an,Nhan vien,Nu,45,20,Dai hoc,18.62,Thấp,Thấp
+NV0584,Hai Phong,Cong an,Pho giam doc,Nu,48,24,Dai hoc,57.69,Cao,Cao
+NV0585,Ho Chi Minh,Cong an,Nhan vien,Nam,37,12,Dai hoc,24.35,Trung bình,Trung bình
+NV0586,Ha Noi,Cong an,Nhan vien,Nam,48,25,Dai hoc,21.34,Thấp,Trung bình
+NV0587,Ho Chi Minh,Cong an,Nhan vien,Nam,42,18,Cao dang,23.11,Trung bình,Trung bình
+NV0588,Da Nang,Cong an,Chuyen vien,Nu,35,11,Dai hoc,29.08,Trung bình,Trung bình
+NV0589,Ha Noi,Cong an,Truong phong,Nam,30,7,Thac si,55.72,Cao,Cao
+NV0590,Ho Chi Minh,Cong an,Pho phong,Nam,26,2,Cao dang,36.69,Cao,Cao
+NV0591,Hai Phong,Cong an,Truong phong,Nam,36,11,Dai hoc,42.58,Cao,Cao
+NV0592,Da Nang,Cong an,Truong phong,Nu,38,13,Thac si,51.87,Cao,Cao
+NV0593,Hai Phong,Cong an,Truong phong,Nam,35,12,Cao dang,43.1,Cao,Cao
+NV0594,Ha Noi,Cong an,Truong phong,Nam,44,22,Dai hoc,51.1,Cao,Cao
+NV0595,Da Nang,Cong an,Pho phong,Nu,50,26,Cao dang,40.1,Cao,Cao
+NV0596,Ha Noi,Cong an,Nhan vien,Nam,38,13,Dai hoc,22.82,Trung bình,Trung bình
+NV0597,Hai Phong,Cong an,Chuyen vien,Nam,32,7,Tien si,37.83,Cao,Cao
+NV0598,Ha Noi,Cong an,Nhan vien,Nam,24,1,Dai hoc,16.99,Thấp,Trung bình
+NV0599,Hai Phong,Cong an,Nhan vien,Nam,36,13,Cao dang,16.24,Thấp,Thấp
+NV0600,Hai Phong,Cong an,Chuyen vien,Nam,50,28,Thac si,34.4,Cao,Cao
+NV0601,Ho Chi Minh,Cong an,Chuyen vien,Nam,50,28,Tien si,51.99,Cao,Cao
+NV0602,Da Nang,Cong an,Pho giam doc,Nam,34,12,Cao dang,48.7,Cao,Cao
+NV0603,Ha Noi,Cong an,Chuyen vien,Nam,41,19,Thac si,38.34,Cao,Cao
+NV0604,Da Nang,Cong an,Nhan vien,Nam,52,30,Thac si,28.85,Trung bình,Trung bình
+NV0605,Ha Noi,Cong an,Nhan vien,Nam,50,28,Thac si,28.07,Trung bình,Trung bình
+NV0606,Ho Chi Minh,Cong an,Truong phong,Nu,35,11,Thac si,61.74,Cao,Cao
+NV0607,Ha Noi,Cong an,Chuyen vien,Nam,40,17,Thac si,35.95,Cao,Cao
+NV0608,Da Nang,Cong an,Pho giam doc,Nam,39,15,Dai hoc,55.28,Cao,Cao
+NV0609,Da Nang,Cong an,Nhan vien,Nam,41,18,Dai hoc,21.12,Thấp,Thấp
+NV0610,Ha Noi,Cong an,Nhan vien,Nam,27,5,Thac si,21.1,Thấp,Thấp
+NV0611,Da Nang,Cong an,Pho phong,Nam,55,30,Dai hoc,41.72,Cao,Cao
+NV0612,Can Tho,Cong an,Nhan vien,Nu,31,7,Thac si,18.24,Thấp,Thấp
+NV0613,Da Nang,Cong an,Pho phong,Nu,35,10,Thac si,37.72,Cao,Cao
+NV0614,Hai Phong,Cong an,Chuyen vien,Nam,31,9,Trung cap,23.77,Trung bình,Trung bình
+NV0615,Can Tho,Cong an,Pho giam doc,Nu,47,23,Dai hoc,59.58,Cao,Cao
+NV0616,Ha Noi,Cong an,Nhan vien,Nam,37,14,Dai hoc,23.01,Trung bình,Thấp
+NV0617,Hai Phong,Cong an,Chuyen vien,Nam,40,17,Tien si,39.88,Cao,Cao
+NV0618,Can Tho,Cong an,Chuyen vien,Nu,28,5,Thac si,27.04,Trung bình,Trung bình
+NV0619,Ho Chi Minh,Cong an,Nhan vien,Nam,30,5,Tien si,26.88,Trung bình,Trung bình
+NV0620,Da Nang,Cong an,Chuyen vien,Nu,36,13,Dai hoc,25.15,Trung bình,Trung bình
+NV0621,Ho Chi Minh,Cong an,Truong phong,Nu,34,12,Dai hoc,50.64,Cao,Cao
+NV0622,Ho Chi Minh,Cong an,Nhan vien,Nam,27,5,Dai hoc,21.63,Trung bình,Trung bình
+NV0623,Ha Noi,Cong an,Chuyen vien,Nu,48,23,Cao dang,31.66,Trung bình,Trung bình
+NV0624,Can Tho,Cong an,Pho phong,Nu,27,5,Cao dang,54.32,Cao,Cao
+NV0625,Da Nang,Cong an,Chuyen vien,Nam,37,12,Dai hoc,23.45,Trung bình,Trung bình
+NV0626,Ho Chi Minh,Cong an,Pho giam doc,Nu,45,20,Dai hoc,66.2,Cao,Cao
+NV0627,Ho Chi Minh,Cong an,Pho giam doc,Nam,22,0,Dai hoc,56.37,Cao,Cao
+NV0628,Can Tho,Cong an,Nhan vien,Nu,22,0,Thac si,21.56,Thấp,Thấp
+NV0629,Ho Chi Minh,Cong an,Nhan vien,Nam,36,11,Thac si,24.94,Trung bình,Trung bình
+NV0630,Ho Chi Minh,Cong an,Chuyen vien,Nam,40,18,Thac si,37.11,Cao,Cao
+NV0631,Can Tho,Cong an,Nhan vien,Nam,53,28,Dai hoc,17.67,Thấp,Thấp
+NV0632,Hai Phong,Cong an,Chuyen vien,Nu,49,27,Dai hoc,60.99,Cao,Cao
+NV0633,Hai Phong,Cong an,Giam doc,Nu,39,14,Thac si,81.38,Cao,Cao
+NV0634,Ha Noi,Cong an,Chuyen vien,Nu,22,0,Dai hoc,25.95,Trung bình,Trung bình
+NV0635,Ha Noi,Cong an,Truong phong,Nam,41,17,Dai hoc,53.92,Cao,Cao
+NV0636,Can Tho,Cong an,Chuyen vien,Nu,38,14,Thac si,30.05,Trung bình,Trung bình
+NV0637,Hai Phong,Cong an,Truong phong,Nu,59,37,Dai hoc,52.91,Cao,Cao
+NV0638,Ho Chi Minh,Cong an,Pho phong,Nu,42,18,Dai hoc,46.08,Cao,Cao
+NV0639,Can Tho,Cong an,Pho phong,Nam,51,29,Cao dang,35.69,Cao,Cao
+NV0640,Can Tho,Quan ly Do thi,Chuyen vien,Nam,43,21,Dai hoc,22.0,Trung bình,Trung bình
+NV0641,Ha Noi,Quan ly Do thi,Pho phong,Nam,29,7,Thac si,37.48,Cao,Cao
+NV0642,Ho Chi Minh,Quan ly Do thi,Chuyen vien,Nam,31,6,Dai hoc,24.93,Trung bình,Trung bình
+NV0643,Hai Phong,Quan ly Do thi,Nhan vien,Nam,49,26,Dai hoc,17.99,Thấp,Thấp
+NV0644,Can Tho,Quan ly Do thi,Nhan vien,Nu,22,0,Thac si,15.92,Thấp,Thấp
+NV0645,Ha Noi,Quan ly Do thi,Nhan vien,Nu,38,15,Cao dang,17.02,Thấp,Thấp
+NV0646,Hai Phong,Quan ly Do thi,Pho phong,Nam,24,0,Dai hoc,26.6,Trung bình,Trung bình
+NV0647,Can Tho,Quan ly Do thi,Pho phong,Nu,30,7,Thac si,29.59,Trung bình,Trung bình
+NV0648,Ho Chi Minh,Quan ly Do thi,Giam doc,Nam,37,15,Dai hoc,68.5,Cao,Cao
+NV0649,Can Tho,Quan ly Do thi,Nhan vien,Nam,54,31,Dai hoc,21.03,Thấp,Thấp
+NV0650,Hai Phong,Quan ly Do thi,Truong phong,Nam,53,28,Thac si,47.43,Cao,Cao
+NV0651,Ha Noi,Quan ly Do thi,Nhan vien,Nu,28,3,Dai hoc,15.15,Thấp,Thấp
+NV0652,Hai Phong,Quan ly Do thi,Nhan vien,Nam,36,12,Thac si,17.66,Thấp,Thấp
+NV0653,Can Tho,Quan ly Do thi,Chuyen vien,Nu,40,18,Dai hoc,25.47,Trung bình,Trung bình
+NV0654,Ha Noi,Quan ly Do thi,Pho phong,Nu,35,12,Thac si,38.11,Cao,Cao
+NV0655,Hai Phong,Quan ly Do thi,Truong phong,Nam,28,5,Dai hoc,34.42,Cao,Cao
+NV0656,Can Tho,Quan ly Do thi,Pho giam doc,Nu,28,6,Dai hoc,40.04,Cao,Cao
+NV0657,Hai Phong,Quan ly Do thi,Pho phong,Nam,34,12,Dai hoc,25.52,Trung bình,Trung bình
+NV0658,Da Nang,Quan ly Do thi,Nhan vien,Nam,33,8,Thac si,20.98,Thấp,Thấp
+NV0659,Ha Noi,Quan ly Do thi,Nhan vien,Nu,46,23,Dai hoc,20.42,Thấp,Thấp
+NV0660,Ha Noi,Quan ly Do thi,Giam doc,Nu,39,16,Cao dang,62.3,Cao,Cao
+NV0661,Ho Chi Minh,Quan ly Do thi,Chuyen vien,Nu,44,22,Dai hoc,30.76,Trung bình,Trung bình
+NV0662,Can Tho,Quan ly Do thi,Nhan vien,Nu,36,12,Dai hoc,14.86,Thấp,Thấp
+NV0663,Hai Phong,Quan ly Do thi,Chuyen vien,Nu,40,18,Dai hoc,26.21,Trung bình,Trung bình
+NV0664,Ho Chi Minh,Quan ly Do thi,Nhan vien,Nam,29,4,Cao dang,14.91,Thấp,Thấp
+NV0665,Ha Noi,Quan ly Do thi,Chuyen vien,Nam,55,32,Dai hoc,31.77,Trung bình,Trung bình
+NV0666,Ho Chi Minh,Quan ly Do thi,Chuyen vien,Nam,22,0,Thac si,28.63,Trung bình,Trung bình
+NV0667,Da Nang,Quan ly Do thi,Nhan vien,Nam,36,13,Dai hoc,18.79,Thấp,Thấp
+NV0668,Can Tho,Quan ly Do thi,Truong phong,Nu,35,11,Thac si,35.77,Cao,Cao
+NV0669,Can Tho,Quan ly Do thi,Truong phong,Nam,22,0,Thac si,37.03,Cao,Cao
+NV0670,Can Tho,Quan ly Do thi,Nhan vien,Nam,38,14,Dai hoc,16.5,Thấp,Thấp
+NV0671,Hai Phong,Quan ly Do thi,Pho phong,Nam,34,9,Tien si,36.59,Cao,Cao
+NV0672,Hai Phong,Quan ly Do thi,Nhan vien,Nam,36,13,Dai hoc,16.89,Thấp,Thấp
+NV0673,Ha Noi,Quan ly Do thi,Nhan vien,Nam,28,6,Thac si,21.69,Trung bình,Trung bình
+NV0674,Ha Noi,Quan ly Do thi,Nhan vien,Nam,61,38,Dai hoc,21.62,Trung bình,Trung bình
+NV0675,Hai Phong,Quan ly Do thi,Chuyen vien,Nu,36,14,Tien si,32.2,Cao,Trung bình
+NV0676,Ho Chi Minh,Quan ly Do thi,Chuyen vien,Nu,48,24,Cao dang,25.05,Trung bình,Trung bình
+NV0677,Ho Chi Minh,Quan ly Do thi,Nhan vien,Nu,40,17,Tien si,25.5,Trung bình,Trung bình
+NV0678,Hai Phong,Quan ly Do thi,Pho phong,Nam,30,6,Thac si,31.51,Trung bình,Trung bình
+NV0679,Can Tho,Quan ly Do thi,Nhan vien,Nam,35,11,Thac si,16.75,Thấp,Thấp
+NV0680,Ho Chi Minh,Quan ly Do thi,Nhan vien,Nu,34,10,Dai hoc,19.01,Thấp,Thấp
+NV0681,Hai Phong,Quan ly Do thi,Pho phong,Nu,41,19,Thac si,32.22,Cao,Cao
+NV0682,Ho Chi Minh,Quan ly Do thi,Nhan vien,Nu,63,41,Dai hoc,24.26,Trung bình,Trung bình
+NV0683,Ha Noi,Quan ly Do thi,Nhan vien,Nu,22,0,Thac si,51.32,Cao,Cao
+NV0684,Ho Chi Minh,Quan ly Do thi,Nhan vien,Nu,52,29,Thac si,25.47,Trung bình,Trung bình
+NV0685,Hai Phong,Quan ly Do thi,Pho phong,Nam,22,0,Dai hoc,25.7,Trung bình,Trung bình
+NV0686,Da Nang,Quan ly Do thi,Chuyen vien,Nu,46,23,Thac si,30.27,Trung bình,Trung bình
+NV0687,Can Tho,Quan ly Do thi,Pho phong,Nam,22,0,Thac si,27.12,Trung bình,Trung bình
+NV0688,Ha Noi,Quan ly Do thi,Chuyen vien,Nam,45,20,Dai hoc,27.25,Trung bình,Trung bình
+NV0689,Can Tho,Quan ly Do thi,Nhan vien,Nam,42,18,Dai hoc,15.32,Thấp,Thấp
+NV0690,Can Tho,Quan ly Do thi,Nhan vien,Nu,24,1,Dai hoc,10.54,Thấp,Thấp
+NV0691,Ho Chi Minh,Quan ly Do thi,Chuyen vien,Nu,30,6,Trung cap,22.08,Trung bình,Cao
+NV0692,Da Nang,Quan ly Do thi,Giam doc,Nam,36,12,Tien si,81.31,Cao,Cao
+NV0693,Hai Phong,Quan ly Do thi,Nhan vien,Nam,50,25,Thac si,18.04,Thấp,Thấp
+NV0694,Can Tho,Quan ly Do thi,Pho phong,Nam,54,30,Dai hoc,31.14,Trung bình,Trung bình
+NV0695,Da Nang,Quan ly Do thi,Truong phong,Nam,22,0,Dai hoc,32.18,Cao,Cao
+NV0696,Hai Phong,Quan ly Do thi,Chuyen vien,Nu,33,11,Dai hoc,23.75,Trung bình,Trung bình
+NV0697,Ha Noi,Quan ly Do thi,Chuyen vien,Nam,22,0,Thac si,25.1,Trung bình,Trung bình
+NV0698,Da Nang,Quan ly Do thi,Nhan vien,Nam,54,29,Thac si,21.61,Trung bình,Trung bình
+NV0699,Hai Phong,Quan ly Do thi,Nhan vien,Nu,42,20,Trung cap,17.03,Thấp,Thấp
+NV0700,Hai Phong,Quan ly Do thi,Chuyen vien,Nu,41,16,Trung cap,23.32,Trung bình,Trung bình
+NV0701,Ho Chi Minh,Quan ly Do thi,Nhan vien,Nam,33,8,Dai hoc,18.88,Thấp,Thấp
+NV0702,Da Nang,Quan ly Do thi,Pho giam doc,Nam,47,24,Thac si,57.5,Cao,Cao
+NV0703,Can Tho,Quan ly Do thi,Nhan vien,Nam,53,31,Dai hoc,18.07,Thấp,Thấp
+NV0704,Hai Phong,Quan ly Do thi,Nhan vien,Nu,22,0,Cao dang,13.1,Thấp,Thấp
+NV0705,Ho Chi Minh,Quan ly Do thi,Pho phong,Nam,34,11,Dai hoc,38.68,Cao,Cao
+NV0706,Can Tho,Quan ly Do thi,Nhan vien,Nu,42,18,Dai hoc,18.06,Thấp,Thấp
+NV0707,Ha Noi,Quan ly Do thi,Nhan vien,Nu,34,9,Dai hoc,16.41,Thấp,Thấp
+NV0708,Da Nang,Quan ly Do thi,Pho phong,Nu,46,22,Dai hoc,30.77,Trung bình,Trung bình
+NV0709,Hai Phong,Quan ly Do thi,Pho phong,Nu,45,21,Dai hoc,31.85,Trung bình,Cao
+NV0710,Ha Noi,Quan ly Do thi,Nhan vien,Nu,65,40,Tien si,32.91,Cao,Cao
+NV0711,Da Nang,Quan ly Do thi,Chuyen vien,Nam,50,28,Dai hoc,27.43,Trung bình,Trung bình
+NV0712,Ha Noi,Quan ly Do thi,Pho giam doc,Nam,44,20,Tien si,74.59,Cao,Cao
+NV0713,Ha Noi,Quan ly Do thi,Chuyen vien,Nu,50,25,Cao dang,28.08,Trung bình,Trung bình
+NV0714,Ho Chi Minh,Quan ly Do thi,Pho phong,Nam,42,20,Dai hoc,36.11,Cao,Cao
+NV0715,Da Nang,Quan ly Do thi,Nhan vien,Nu,33,10,Tien si,19.85,Thấp,Thấp
+NV0716,Hai Phong,Quan ly Do thi,Chuyen vien,Nam,35,10,Trung cap,18.76,Thấp,Thấp
+NV0717,Ho Chi Minh,Quan ly Do thi,Chuyen vien,Nam,55,32,Dai hoc,33.13,Cao,Cao
+NV0718,Hai Phong,Quan ly Do thi,Nhan vien,Nam,49,24,Dai hoc,18.14,Thấp,Thấp
+NV0719,Hai Phong,Quan ly Do thi,Nhan vien,Nam,48,23,Tien si,20.93,Thấp,Trung bình
+NV0720,Can Tho,Quan ly Do thi,Nhan vien,Nu,46,22,Thac si,21.22,Thấp,Thấp
+NV0721,Ha Noi,Quan ly Do thi,Pho phong,Nu,26,3,Dai hoc,31.34,Trung bình,Trung bình
+NV0722,Hai Phong,Quan ly Do thi,Nhan vien,Nu,46,21,Thac si,20.65,Thấp,Thấp
+NV0723,Can Tho,Quan ly Do thi,Pho giam doc,Nu,39,14,Tien si,59.34,Cao,Cao
+NV0724,Da Nang,Quan ly Do thi,Pho phong,Nam,33,11,Dai hoc,30.18,Trung bình,Trung bình
+NV0725,Can Tho,Quan ly Do thi,Pho phong,Nam,44,20,Dai hoc,28.58,Trung bình,Trung bình
+NV0726,Da Nang,Quan ly Do thi,Pho phong,Nu,46,24,Dai hoc,33.46,Cao,Cao
+NV0727,Ho Chi Minh,Quan ly Do thi,Nhan vien,Nam,22,0,Dai hoc,17.91,Thấp,Thấp
+NV0728,Ha Noi,Quan ly Do thi,Nhan vien,Nu,44,19,Dai hoc,19.52,Thấp,Thấp
+NV0729,Can Tho,Quan ly Do thi,Nhan vien,Nam,36,14,Cao dang,13.01,Thấp,Thấp
+NV0730,Hai Phong,Quan ly Do thi,Chuyen vien,Nam,51,28,Dai hoc,23.52,Trung bình,Trung bình
+NV0731,Hai Phong,Quan ly Do thi,Nhan vien,Nam,47,23,Cao dang,15.95,Thấp,Thấp
+NV0732,Ha Noi,Quan ly Do thi,Nhan vien,Nu,45,21,Dai hoc,18.94,Thấp,Trung bình
+NV0733,Can Tho,Quan ly Do thi,Truong phong,Nu,22,0,Dai hoc,27.27,Trung bình,Cao
+NV0734,Da Nang,Quan ly Do thi,Chuyen vien,Nam,41,19,Dai hoc,25.92,Trung bình,Trung bình
+NV0735,Hai Phong,Quan ly Do thi,Nhan vien,Nu,28,3,Thac si,18.28,Thấp,Thấp
+NV0736,Ha Noi,Quan ly Do thi,Nhan vien,Nam,32,9,Tien si,25.33,Trung bình,Trung bình
+NV0737,Hai Phong,Quan ly Do thi,Nhan vien,Nu,36,14,Tien si,20.73,Thấp,Thấp
+NV0738,Can Tho,Quan ly Do thi,Chuyen vien,Nu,38,14,Cao dang,20.04,Thấp,Thấp
+NV0739,Ho Chi Minh,Quan ly Do thi,Truong phong,Nam,35,11,Dai hoc,40.82,Cao,Cao
+NV0740,Can Tho,Quan ly Do thi,Nhan vien,Nam,42,18,Dai hoc,14.82,Thấp,Thấp
+NV0741,Hai Phong,Quan ly Do thi,Chuyen vien,Nam,48,24,Dai hoc,26.21,Trung bình,Trung bình
+NV0742,Da Nang,Quan ly Do thi,Chuyen vien,Nu,51,29,Dai hoc,26.92,Trung bình,Trung bình
+NV0743,Can Tho,Quan ly Do thi,Truong phong,Nam,54,31,Dai hoc,41.87,Cao,Cao
+NV0744,Can Tho,Quan ly Do thi,Nhan vien,Nu,30,6,Dai hoc,13.56,Thấp,Thấp
+NV0745,Ho Chi Minh,Quan ly Do thi,Truong phong,Nam,47,23,Thac si,55.67,Cao,Cao
+NV0746,Ha Noi,Quan ly Do thi,Nhan vien,Nam,23,1,Dai hoc,16.85,Thấp,Thấp
+NV0747,Da Nang,Quan ly Do thi,Chuyen vien,Nam,37,12,Dai hoc,23.79,Trung bình,Trung bình
+NV0748,Hai Phong,Quan ly Do thi,Chuyen vien,Nu,53,28,Thac si,30.35,Trung bình,Trung bình
+NV0749,Ha Noi,Quan ly Do thi,Chuyen vien,Nam,40,18,Dai hoc,28.1,Trung bình,Trung bình
+NV0750,Ho Chi Minh,Quan ly Do thi,Chuyen vien,Nu,53,28,Dai hoc,32.0,Trung bình,Trung bình
+NV0751,Ha Noi,Quan ly Do thi,Nhan vien,Nam,45,21,Dai hoc,23.41,Trung bình,Trung bình
+NV0752,Hai Phong,Quan ly Do thi,Pho giam doc,Nam,31,7,Dai hoc,43.79,Cao,Cao
+NV0753,Ha Noi,Quan ly Do thi,Pho giam doc,Nam,29,4,Thac si,55.31,Cao,Cao
+NV0754,Da Nang,Quan ly Do thi,Chuyen vien,Nam,25,2,Dai hoc,22.59,Trung bình,Trung bình
+NV0755,Hai Phong,Quan ly Do thi,Nhan vien,Nu,35,13,Dai hoc,15.18,Thấp,Thấp
+NV0756,Da Nang,Quan ly Do thi,Chuyen vien,Nu,31,8,Trung cap,18.09,Thấp,Thấp
+NV0757,Ha Noi,Quan ly Do thi,Pho giam doc,Nam,27,2,Trung cap,41.76,Cao,Cao
+NV0758,Ha Noi,Quan ly Do thi,Truong phong,Nu,50,25,Trung cap,39.83,Cao,Cao
+NV0759,Ho Chi Minh,Quan ly Do thi,Nhan vien,Nu,37,13,Thac si,22.53,Trung bình,Trung bình
+NV0760,Da Nang,Tai chinh,Truong phong,Nam,31,8,Tien si,65.81,Cao,Cao
+NV0761,Hai Phong,Tai chinh,Pho giam doc,Nam,39,17,Dai hoc,58.95,Cao,Cao
+NV0762,Can Tho,Tai chinh,Giam doc,Nam,45,21,Dai hoc,78.24,Cao,Cao
+NV0763,Hai Phong,Tai chinh,Pho giam doc,Nam,30,7,Cao dang,52.36,Cao,Cao
+NV0764,Ho Chi Minh,Tai chinh,Nhan vien,Nam,27,5,Dai hoc,25.48,Trung bình,Trung bình
+NV0765,Da Nang,Tai chinh,Nhan vien,Nam,39,17,Trung cap,18.07,Thấp,Thấp
+NV0766,Can Tho,Tai chinh,Chuyen vien,Nam,54,29,Dai hoc,32.43,Cao,Cao
+NV0767,Can Tho,Tai chinh,Truong phong,Nam,43,21,Cao dang,98.24,Cao,Cao
+NV0768,Ha Noi,Tai chinh,Giam doc,Nu,35,10,Thac si,96.04,Cao,Cao
+NV0769,Can Tho,Tai chinh,Nhan vien,Nu,36,11,Cao dang,15.91,Thấp,Thấp
+NV0770,Ho Chi Minh,Tai chinh,Truong phong,Nam,36,12,Tien si,72.64,Cao,Cao
+NV0771,Da Nang,Tai chinh,Nhan vien,Nu,48,25,Thac si,27.17,Trung bình,Trung bình
+NV0772,Ho Chi Minh,Tai chinh,Chuyen vien,Nu,41,18,Thac si,44.3,Cao,Cao
+NV0773,Can Tho,Tai chinh,Nhan vien,Nu,34,9,Dai hoc,20.71,Thấp,Thấp
+NV0774,Da Nang,Tai chinh,Nhan vien,Nam,22,0,Thac si,25.07,Trung bình,Trung bình
+NV0775,Ho Chi Minh,Tai chinh,Nhan vien,Nam,47,25,Thac si,30.47,Trung bình,Trung bình
+NV0776,Ho Chi Minh,Tai chinh,Chuyen vien,Nu,27,5,Dai hoc,40.47,Cao,Cao
+NV0777,Ha Noi,Tai chinh,Nhan vien,Nam,31,6,Dai hoc,20.92,Thấp,Thấp
+NV0778,Hai Phong,Tai chinh,Nhan vien,Nu,29,4,Dai hoc,23.0,Trung bình,Trung bình
+NV0779,Can Tho,Tai chinh,Pho phong,Nam,23,0,Trung cap,28.53,Trung bình,Trung bình
+NV0780,Can Tho,Tai chinh,Truong phong,Nu,40,16,Dai hoc,44.3,Cao,Cao
+NV0781,Ha Noi,Tai chinh,Chuyen vien,Nam,53,30,Tien si,57.74,Cao,Cao
+NV0782,Da Nang,Tai chinh,Truong phong,Nam,41,18,Dai hoc,50.58,Cao,Cao
+NV0783,Da Nang,Tai chinh,Chuyen vien,Nam,28,4,Cao dang,28.23,Trung bình,Trung bình
+NV0784,Hai Phong,Tai chinh,Nhan vien,Nu,46,21,Dai hoc,22.95,Trung bình,Trung bình
+NV0785,Ho Chi Minh,Tai chinh,Nhan vien,Nam,57,34,Cao dang,30.76,Trung bình,Trung bình
+NV0786,Da Nang,Tai chinh,Nhan vien,Nam,39,16,Dai hoc,25.96,Trung bình,Thấp
+NV0787,Can Tho,Tai chinh,Nhan vien,Nam,30,6,Cao dang,17.26,Thấp,Thấp
+NV0788,Ha Noi,Tai chinh,Chuyen vien,Nu,38,15,Cao dang,35.31,Cao,Cao
+NV0789,Ha Noi,Tai chinh,Nhan vien,Nam,44,21,Cao dang,27.42,Trung bình,Trung bình
+NV0790,Hai Phong,Tai chinh,Nhan vien,Nam,39,15,Dai hoc,16.97,Thấp,Trung bình
+NV0791,Can Tho,Tai chinh,Pho phong,Nu,33,11,Cao dang,33.45,Cao,Cao
+NV0792,Ho Chi Minh,Tai chinh,Pho phong,Nu,39,15,Dai hoc,50.01,Cao,Cao
+NV0793,Can Tho,Tai chinh,Nhan vien,Nu,54,29,Dai hoc,24.59,Trung bình,Trung bình
+NV0794,Ho Chi Minh,Tai chinh,Nhan vien,Nu,37,13,Dai hoc,23.59,Trung bình,Trung bình
+NV0795,Can Tho,Tai chinh,Nhan vien,Nam,53,29,Tien si,35.19,Cao,Cao
+NV0796,Da Nang,Tai chinh,Chuyen vien,Nam,47,22,Tien si,45.87,Cao,Cao
+NV0797,Hai Phong,Tai chinh,Nhan vien,Nu,49,27,Dai hoc,27.62,Trung bình,Trung bình
+NV0798,Hai Phong,Tai chinh,Pho phong,Nu,48,24,Thac si,49.69,Cao,Cao
+NV0799,Da Nang,Tai chinh,Pho phong,Nam,26,4,Dai hoc,36.95,Cao,Cao
+NV0800,Da Nang,Tai chinh,Chuyen vien,Nu,27,4,Cao dang,29.69,Trung bình,Trung bình
+NV0801,Da Nang,Tai chinh,Nhan vien,Nu,38,15,Dai hoc,22.51,Trung bình,Trung bình
+NV0802,Ha Noi,Tai chinh,Nhan vien,Nam,32,8,Dai hoc,26.95,Trung bình,Trung bình
+NV0803,Ho Chi Minh,Tai chinh,Nhan vien,Nu,43,21,Cao dang,30.18,Trung bình,Trung bình
+NV0804,Hai Phong,Tai chinh,Pho phong,Nam,31,8,Thac si,41.85,Cao,Cao
+NV0805,Ha Noi,Tai chinh,Pho phong,Nam,45,22,Cao dang,53.16,Cao,Cao
+NV0806,Can Tho,Tai chinh,Chuyen vien,Nu,30,5,Thac si,31.96,Trung bình,Thấp
+NV0807,Hai Phong,Tai chinh,Chuyen vien,Nu,53,29,Dai hoc,69.25,Cao,Cao
+NV0808,Ha Noi,Tai chinh,Pho phong,Nam,44,20,Dai hoc,47.34,Cao,Cao
+NV0809,Ha Noi,Tai chinh,Pho giam doc,Nam,60,36,Dai hoc,80.32,Cao,Cao
+NV0810,Ha Noi,Tai chinh,Nhan vien,Nu,43,18,Thac si,29.33,Trung bình,Trung bình
+NV0811,Hai Phong,Tai chinh,Pho phong,Nu,45,23,Dai hoc,48.77,Cao,Cao
+NV0812,Da Nang,Tai chinh,Pho phong,Nu,45,22,Cao dang,38.95,Cao,Cao
+NV0813,Ho Chi Minh,Tai chinh,Pho phong,Nu,37,12,Dai hoc,41.32,Cao,Cao
+NV0814,Da Nang,Tai chinh,Chuyen vien,Nu,43,18,Thac si,38.25,Cao,Cao
+NV0815,Hai Phong,Tai chinh,Nhan vien,Nam,30,5,Thac si,24.82,Trung bình,Trung bình
+NV0816,Ha Noi,Tai chinh,Nhan vien,Nu,45,21,Dai hoc,29.04,Trung bình,Trung bình
+NV0817,Da Nang,Tai chinh,Chuyen vien,Nam,29,7,Tien si,40.99,Cao,Trung bình
+NV0818,Ha Noi,Tai chinh,Nhan vien,Nam,29,7,Dai hoc,25.92,Trung bình,Thấp
+NV0819,Hai Phong,Tai chinh,Chuyen vien,Nam,48,23,Thac si,40.43,Cao,Trung bình
+NV0820,Ha Noi,Tai chinh,Chuyen vien,Nu,26,2,Dai hoc,36.91,Cao,Cao
+NV0821,Ho Chi Minh,Tai chinh,Giam doc,Nam,63,40,Dai hoc,112.64,Cao,Cao
+NV0822,Ha Noi,Tai chinh,Nhan vien,Nu,45,21,Dai hoc,27.6,Trung bình,Trung bình
+NV0823,Can Tho,Tai chinh,Nhan vien,Nam,29,5,Dai hoc,21.33,Thấp,Thấp
+NV0824,Ha Noi,Tai chinh,Pho phong,Nu,45,20,Cao dang,49.92,Cao,Cao
+NV0825,Da Nang,Tai chinh,Chuyen vien,Nam,37,13,Dai hoc,26.73,Trung bình,Trung bình
+NV0826,Ha Noi,Tai chinh,Chuyen vien,Nu,32,10,Cao dang,27.3,Trung bình,Trung bình
+NV0827,Ha Noi,Tai chinh,Nhan vien,Nu,35,10,Thac si,27.79,Trung bình,Trung bình
+NV0828,Hai Phong,Tai chinh,Chuyen vien,Nu,34,9,Thac si,33.73,Cao,Cao
+NV0829,Hai Phong,Tai chinh,Nhan vien,Nam,42,18,Dai hoc,24.46,Trung bình,Thấp
+NV0830,Hai Phong,Tai chinh,Chuyen vien,Nu,33,11,Thac si,36.92,Cao,Cao
+NV0831,Hai Phong,Tai chinh,Nhan vien,Nam,30,7,Dai hoc,20.33,Thấp,Thấp
+NV0832,Hai Phong,Tai chinh,Truong phong,Nam,42,20,Dai hoc,50.21,Cao,Cao
+NV0833,Can Tho,Tai chinh,Nhan vien,Nu,36,14,Trung cap,12.24,Thấp,Thấp
+NV0834,Da Nang,Tai chinh,Pho phong,Nu,40,18,Dai hoc,45.15,Cao,Cao
+NV0835,Can Tho,Tai chinh,Nhan vien,Nu,41,17,Dai hoc,19.27,Thấp,Thấp
+NV0836,Can Tho,Tai chinh,Nhan vien,Nu,36,11,Dai hoc,18.81,Thấp,Thấp
+NV0837,Can Tho,Tai chinh,Pho giam doc,Nam,22,0,Trung cap,41.69,Cao,Cao
+NV0838,Da Nang,Tai chinh,Pho phong,Nam,42,17,Tien si,58.6,Cao,Cao
+NV0839,Da Nang,Tai chinh,Pho phong,Nu,61,36,Dai hoc,51.28,Cao,Cao
+NV0840,Ha Noi,Tai chinh,Chuyen vien,Nam,45,21,Dai hoc,37.44,Cao,Cao
+NV0841,Hai Phong,Tai chinh,Chuyen vien,Nam,40,15,Dai hoc,29.17,Trung bình,Trung bình
+NV0842,Hai Phong,Tai chinh,Nhan vien,Nu,45,22,Dai hoc,25.23,Trung bình,Trung bình
+NV0843,Ha Noi,Tai chinh,Pho phong,Nu,50,26,Thac si,56.67,Cao,Cao
+NV0844,Ho Chi Minh,Tai chinh,Chuyen vien,Nu,30,5,Thac si,39.35,Cao,Cao
+NV0845,Da Nang,Tai chinh,Chuyen vien,Nam,22,0,Thac si,32.15,Trung bình,Trung bình
+NV0846,Ha Noi,Tai chinh,Truong phong,Nam,23,0,Dai hoc,43.05,Cao,Cao
+NV0847,Ha Noi,Tai chinh,Nhan vien,Nu,22,0,Dai hoc,24.38,Trung bình,Trung bình
+NV0848,Can Tho,Tai chinh,Truong phong,Nam,31,8,Dai hoc,45.01,Cao,Cao
+NV0849,Da Nang,Tai chinh,Truong phong,Nam,24,1,Trung cap,39.8,Cao,Cao
+NV0850,Da Nang,Tai chinh,Truong phong,Nu,49,26,Dai hoc,52.38,Cao,Cao
+NV0851,Da Nang,Tai chinh,Pho phong,Nam,31,7,Dai hoc,40.37,Cao,Cao
+NV0852,Ha Noi,Tai chinh,Chuyen vien,Nu,49,26,Dai hoc,37.34,Cao,Cao
+NV0853,Da Nang,Tai chinh,Nhan vien,Nam,51,29,Dai hoc,25.33,Trung bình,Trung bình
+NV0854,Hai Phong,Tai chinh,Nhan vien,Nam,45,20,Cao dang,34.78,Cao,Cao
+NV0855,Hai Phong,Tai chinh,Pho phong,Nu,51,26,Cao dang,40.67,Cao,Cao
+NV0856,Can Tho,Tai chinh,Truong phong,Nam,37,12,Dai hoc,44.85,Cao,Cao
+NV0857,Ha Noi,Tai chinh,Pho giam doc,Nu,26,3,Cao dang,57.86,Cao,Cao
+NV0858,Hai Phong,Tai chinh,Truong phong,Nu,36,12,Tien si,65.98,Cao,Cao
+NV0859,Ho Chi Minh,Tai chinh,Nhan vien,Nu,33,10,Tien si,32.97,Cao,Cao
+NV0860,Da Nang,Tai chinh,Nhan vien,Nu,60,35,Dai hoc,31.59,Trung bình,Trung bình
+NV0861,Hai Phong,Tai chinh,Nhan vien,Nu,27,2,Thac si,23.48,Trung bình,Thấp
+NV0862,Ha Noi,Tai chinh,Nhan vien,Nu,35,13,Dai hoc,21.84,Trung bình,Trung bình
+NV0863,Ha Noi,Tai chinh,Pho phong,Nu,22,0,Dai hoc,43.61,Cao,Cao
+NV0864,Ho Chi Minh,Tai chinh,Nhan vien,Nam,56,31,Dai hoc,33.38,Cao,Cao
+NV0865,Ho Chi Minh,Tai chinh,Pho phong,Nam,25,3,Cao dang,36.08,Cao,Cao
+NV0866,Ho Chi Minh,Tai chinh,Pho phong,Nam,38,15,Thac si,52.88,Cao,Cao
+NV0867,Ha Noi,Tai chinh,Chuyen vien,Nu,45,22,Thac si,45.51,Cao,Cao
+NV0868,Can Tho,Tai chinh,Nhan vien,Nu,45,21,Dai hoc,20.99,Thấp,Thấp
+NV0869,Ha Noi,Tai chinh,Pho giam doc,Nam,41,17,Tien si,95.29,Cao,Cao
+NV0870,Ha Noi,Hanh chinh,Nhan vien,Nu,22,0,Dai hoc,13.41,Thấp,Thấp
+NV0871,Can Tho,Hanh chinh,Chuyen vien,Nam,48,25,Tien si,24.31,Trung bình,Trung bình
+NV0872,Ho Chi Minh,Hanh chinh,Nhan vien,Nu,38,14,Thac si,17.12,Thấp,Thấp
+NV0873,Ho Chi Minh,Hanh chinh,Nhan vien,Nu,29,7,Dai hoc,14.77,Thấp,Thấp
+NV0874,Ha Noi,Hanh chinh,Nhan vien,Nam,56,34,Thac si,20.18,Thấp,Thấp
+NV0875,Da Nang,Hanh chinh,Nhan vien,Nu,59,37,Tien si,21.92,Trung bình,Trung bình
+NV0876,Ha Noi,Hanh chinh,Nhan vien,Nam,39,17,Dai hoc,17.13,Thấp,Thấp
+NV0877,Da Nang,Hanh chinh,Nhan vien,Nam,42,19,Tien si,19.71,Thấp,Thấp
+NV0878,Can Tho,Hanh chinh,Nhan vien,Nam,29,4,Thac si,12.55,Thấp,Thấp
+NV0879,Can Tho,Hanh chinh,Nhan vien,Nu,40,15,Dai hoc,12.36,Thấp,Thấp
+NV0880,Can Tho,Hanh chinh,Chuyen vien,Nam,44,21,Cao dang,17.71,Thấp,Thấp
+NV0881,Da Nang,Hanh chinh,Nhan vien,Nam,38,15,Dai hoc,13.08,Thấp,Thấp
+NV0882,Ho Chi Minh,Hanh chinh,Truong phong,Nam,44,21,Dai hoc,36.31,Cao,Cao
+NV0883,Ha Noi,Hanh chinh,Nhan vien,Nam,47,24,Dai hoc,16.27,Thấp,Thấp
+NV0884,Da Nang,Hanh chinh,Pho phong,Nam,55,32,Dai hoc,27.66,Trung bình,Trung bình
+NV0885,Can Tho,Hanh chinh,Chuyen vien,Nam,56,34,Dai hoc,21.92,Trung bình,Trung bình
+NV0886,Ho Chi Minh,Hanh chinh,Pho phong,Nam,41,18,Dai hoc,28.32,Trung bình,Trung bình
+NV0887,Ha Noi,Hanh chinh,Truong phong,Nam,32,10,Tien si,44.54,Cao,Cao
+NV0888,Can Tho,Hanh chinh,Nhan vien,Nu,44,22,Thac si,15.8,Thấp,Thấp
+NV0889,Da Nang,Hanh chinh,Pho phong,Nu,31,9,Dai hoc,25.01,Trung bình,Trung bình
+NV0890,Can Tho,Hanh chinh,Nhan vien,Nam,53,29,Thac si,17.33,Thấp,Thấp
+NV0891,Da Nang,Hanh chinh,Nhan vien,Nu,45,22,Tien si,18.74,Thấp,Thấp
+NV0892,Hai Phong,Hanh chinh,Chuyen vien,Nam,45,20,Dai hoc,20.88,Thấp,Thấp
+NV0893,Can Tho,Hanh chinh,Nhan vien,Nu,49,26,Dai hoc,13.74,Thấp,Thấp
+NV0894,Can Tho,Hanh chinh,Chuyen vien,Nam,39,17,Dai hoc,21.21,Thấp,Thấp
+NV0895,Can Tho,Hanh chinh,Nhan vien,Nu,34,10,Thac si,14.35,Thấp,Thấp
+NV0896,Ho Chi Minh,Hanh chinh,Pho giam doc,Nam,40,17,Dai hoc,44.89,Cao,Cao
+NV0897,Ha Noi,Hanh chinh,Chuyen vien,Nam,57,33,Dai hoc,23.44,Trung bình,Trung bình
+NV0898,Da Nang,Hanh chinh,Chuyen vien,Nu,34,10,Dai hoc,18.5,Thấp,Thấp
+NV0899,Ho Chi Minh,Hanh chinh,Chuyen vien,Nam,36,11,Thac si,24.69,Trung bình,Trung bình
+NV0900,Can Tho,Hanh chinh,Chuyen vien,Nam,44,21,Dai hoc,21.71,Trung bình,Trung bình
+NV0901,Can Tho,Hanh chinh,Nhan vien,Nu,32,9,Dai hoc,11.96,Thấp,Thấp
+NV0902,Ho Chi Minh,Hanh chinh,Nhan vien,Nu,36,14,Dai hoc,13.36,Thấp,Thấp
+NV0903,Hai Phong,Hanh chinh,Chuyen vien,Nu,25,0,Thac si,17.9,Thấp,Thấp
+NV0904,Ha Noi,Hanh chinh,Nhan vien,Nu,40,15,Dai hoc,14.72,Thấp,Thấp
+NV0905,Ho Chi Minh,Hanh chinh,Chuyen vien,Nam,28,4,Thac si,21.69,Trung bình,Trung bình
+NV0906,Ha Noi,Hanh chinh,Chuyen vien,Nu,46,22,Cao dang,21.63,Trung bình,Trung bình
+NV0907,Ho Chi Minh,Hanh chinh,Nhan vien,Nu,30,8,Cao dang,14.56,Thấp,Thấp
+NV0908,Can Tho,Hanh chinh,Pho phong,Nu,34,11,Dai hoc,22.71,Trung bình,Trung bình
+NV0909,Ho Chi Minh,Hanh chinh,Pho phong,Nu,31,6,Dai hoc,28.21,Trung bình,Trung bình
+NV0910,Hai Phong,Hanh chinh,Chuyen vien,Nu,22,0,Tien si,21.19,Thấp,Thấp
+NV0911,Hai Phong,Hanh chinh,Nhan vien,Nu,37,12,Thac si,13.58,Thấp,Thấp
+NV0912,Hai Phong,Hanh chinh,Nhan vien,Nam,51,29,Dai hoc,14.17,Thấp,Thấp
+NV0913,Ha Noi,Hanh chinh,Chuyen vien,Nam,62,38,Cao dang,23.52,Trung bình,Trung bình
+NV0914,Da Nang,Hanh chinh,Pho phong,Nam,41,16,Dai hoc,24.46,Trung bình,Trung bình
+NV0915,Ha Noi,Hanh chinh,Chuyen vien,Nam,35,13,Dai hoc,21.47,Thấp,Thấp
+NV0916,Ha Noi,Hanh chinh,Nhan vien,Nu,35,13,Thac si,17.38,Thấp,Thấp
+NV0917,Ho Chi Minh,Hanh chinh,Pho giam doc,Nu,53,30,Thac si,55.0,Cao,Cao
+NV0918,Can Tho,Hanh chinh,Truong phong,Nu,45,23,Dai hoc,27.54,Trung bình,Trung bình
+NV0919,Can Tho,Hanh chinh,Chuyen vien,Nam,47,24,Thac si,22.4,Trung bình,Trung bình
+NV0920,Can Tho,Hanh chinh,Pho phong,Nam,46,23,Dai hoc,24.92,Trung bình,Trung bình
+NV0921,Da Nang,Hanh chinh,Chuyen vien,Nam,35,12,Dai hoc,19.59,Thấp,Thấp
+NV0922,Hai Phong,Hanh chinh,Giam doc,Nam,30,7,Dai hoc,41.97,Cao,Cao
+NV0923,Hai Phong,Hanh chinh,Pho phong,Nam,34,10,Thac si,23.07,Trung bình,Trung bình
+NV0924,Ha Noi,Hanh chinh,Nhan vien,Nam,34,9,Thac si,17.41,Thấp,Thấp
+NV0925,Ho Chi Minh,Hanh chinh,Pho phong,Nam,41,17,Thac si,32.23,Cao,Cao
+NV0926,Ho Chi Minh,Hanh chinh,Pho giam doc,Nu,42,17,Dai hoc,46.11,Cao,Cao
+NV0927,Ha Noi,Hanh chinh,Chuyen vien,Nu,37,15,Tien si,27.21,Trung bình,Trung bình
+NV0928,Can Tho,Hanh chinh,Chuyen vien,Nam,32,9,Thac si,19.63,Thấp,Thấp
+NV0929,Ha Noi,Hanh chinh,Pho phong,Nam,53,29,Dai hoc,30.26,Trung bình,Cao
+NV0930,Ha Noi,Hanh chinh,Giam doc,Nam,22,0,Dai hoc,49.6,Cao,Cao
+NV0931,Hai Phong,Hanh chinh,Pho phong,Nu,41,16,Dai hoc,22.24,Trung bình,Trung bình
+NV0932,Hai Phong,Hanh chinh,Nhan vien,Nam,46,22,Cao dang,11.27,Thấp,Thấp
+NV0933,Ho Chi Minh,Hanh chinh,Truong phong,Nam,34,11,Thac si,36.72,Cao,Cao
+NV0934,Ho Chi Minh,Hanh chinh,Chuyen vien,Nam,40,18,Tien si,30.14,Trung bình,Trung bình
+NV0935,Can Tho,Hanh chinh,Truong phong,Nam,49,27,Thac si,35.64,Cao,Cao
+NV0936,Da Nang,Hanh chinh,Truong phong,Nam,40,15,Dai hoc,31.17,Trung bình,Trung bình
+NV0937,Ho Chi Minh,Hanh chinh,Nhan vien,Nam,22,0,Thac si,16.69,Thấp,Thấp
+NV0938,Ha Noi,Hanh chinh,Chuyen vien,Nu,56,32,Cao dang,23.94,Trung bình,Trung bình
+NV0939,Hai Phong,Hanh chinh,Nhan vien,Nam,51,29,Cao dang,16.0,Thấp,Thấp
+NV0940,Da Nang,Hanh chinh,Truong phong,Nam,39,15,Dai hoc,29.86,Trung bình,Trung bình
+NV0941,Da Nang,Hanh chinh,Chuyen vien,Nu,23,0,Dai hoc,19.04,Thấp,Thấp
+NV0942,Can Tho,Hanh chinh,Nhan vien,Nam,28,3,Cao dang,9.78,Thấp,Thấp
+NV0943,Can Tho,Hanh chinh,Chuyen vien,Nam,28,3,Dai hoc,12.97,Thấp,Thấp
+NV0944,Ha Noi,Hanh chinh,Nhan vien,Nu,34,12,Dai hoc,12.63,Thấp,Thấp
+NV0945,Da Nang,Hanh chinh,Truong phong,Nam,30,8,Tien si,37.38,Cao,Cao
+NV0946,Ha Noi,Hanh chinh,Chuyen vien,Nu,50,28,Thac si,26.03,Trung bình,Trung bình
+NV0947,Hai Phong,Hanh chinh,Truong phong,Nu,57,33,Thac si,37.81,Cao,Cao
+NV0948,Ho Chi Minh,Hanh chinh,Chuyen vien,Nu,41,17,Dai hoc,23.9,Trung bình,Trung bình
+NV0949,Ho Chi Minh,Hanh chinh,Nhan vien,Nu,43,21,Thac si,20.24,Thấp,Thấp
+NV0950,Ho Chi Minh,Hanh chinh,Truong phong,Nu,45,20,Trung cap,31.5,Trung bình,Trung bình
+NV0951,Ha Noi,Hanh chinh,Chuyen vien,Nam,34,12,Dai hoc,20.95,Thấp,Thấp
+NV0952,Hai Phong,Hanh chinh,Chuyen vien,Nu,42,18,Dai hoc,19.79,Thấp,Thấp
+NV0953,Ho Chi Minh,Hanh chinh,Nhan vien,Nu,44,19,Dai hoc,15.1,Thấp,Thấp
+NV0954,Ha Noi,Hanh chinh,Nhan vien,Nam,26,1,Dai hoc,14.33,Thấp,Thấp
+NV0955,Hai Phong,Hanh chinh,Truong phong,Nam,22,0,Dai hoc,24.9,Trung bình,Trung bình
+NV0956,Da Nang,Hanh chinh,Nhan vien,Nu,41,18,Dai hoc,14.29,Thấp,Thấp
+NV0957,Ho Chi Minh,Hanh chinh,Chuyen vien,Nu,34,10,Thac si,24.2,Trung bình,Trung bình
+NV0958,Hai Phong,Hanh chinh,Chuyen vien,Nu,27,5,Dai hoc,14.7,Thấp,Thấp
+NV0959,Can Tho,Hanh chinh,Pho phong,Nu,30,7,Dai hoc,22.23,Trung bình,Trung bình
+NV0960,Can Tho,Hanh chinh,Chuyen vien,Nu,22,0,Dai hoc,15.71,Thấp,Thấp
+NV0961,Ha Noi,Hanh chinh,Chuyen vien,Nu,38,14,Thac si,23.89,Trung bình,Trung bình
+NV0962,Ho Chi Minh,Hanh chinh,Truong phong,Nu,36,11,Dai hoc,33.25,Cao,Cao
+NV0963,Can Tho,Hanh chinh,Nhan vien,Nu,42,17,Thac si,15.13,Thấp,Thấp
+NV0964,Ho Chi Minh,Hanh chinh,Pho phong,Nam,57,32,Dai hoc,33.26,Cao,Cao
+NV0965,Can Tho,Hanh chinh,Chuyen vien,Nam,42,19,Tien si,25.73,Trung bình,Trung bình
+NV0966,Da Nang,Hanh chinh,Truong phong,Nam,29,5,Dai hoc,29.01,Trung bình,Trung bình
+NV0967,Ha Noi,Hanh chinh,Pho giam doc,Nu,42,18,Dai hoc,44.28,Cao,Cao
+NV0968,Ho Chi Minh,Hanh chinh,Nhan vien,Nu,32,10,Dai hoc,15.14,Thấp,Thấp
+NV0969,Ho Chi Minh,Hanh chinh,Giam doc,Nam,31,7,Thac si,59.76,Cao,Cao
+NV0970,Can Tho,Hanh chinh,Pho phong,Nam,28,4,Dai hoc,20.4,Thấp,Thấp
+NV0971,Da Nang,Hanh chinh,Nhan vien,Nu,47,25,Dai hoc,15.16,Thấp,Thấp
+NV0972,Hai Phong,Hanh chinh,Nhan vien,Nu,29,7,Dai hoc,12.58,Thấp,Thấp
+NV0973,Hai Phong,Hanh chinh,Nhan vien,Nu,51,29,Thac si,17.26,Thấp,Thấp
+NV0974,Hai Phong,Hanh chinh,Pho phong,Nam,42,18,Thac si,28.71,Trung bình,Cao
+NV0975,Ho Chi Minh,Hanh chinh,Nhan vien,Nam,45,23,Dai hoc,17.59,Thấp,Thấp
+NV0976,Da Nang,Hanh chinh,Chuyen vien,Nu,45,23,Tien si,27.92,Trung bình,Trung bình
+NV0977,Da Nang,Hanh chinh,Nhan vien,Nam,52,28,Cao dang,16.65,Thấp,Thấp
+NV0978,Ho Chi Minh,Hanh chinh,Pho phong,Nu,43,18,Thac si,35.72,Cao,Cao
+NV0979,Ho Chi Minh,Hanh chinh,Chuyen vien,Nu,55,30,Dai hoc,24.19,Trung bình,Trung bình
+NV0980,Da Nang,Hanh chinh,Nhan vien,Nu,47,23,Dai hoc,15.54,Thấp,Thấp
+NV0981,Ho Chi Minh,Hanh chinh,Chuyen vien,Nam,25,2,Dai hoc,18.92,Thấp,Thấp
+NV0982,Ha Noi,Hanh chinh,Nhan vien,Nam,32,7,Tien si,44.75,Cao,Thấp
+NV0983,Da Nang,Hanh chinh,Pho giam doc,Nu,51,28,Cao dang,93.18,Cao,Cao
+NV0984,Hai Phong,Hanh chinh,Nhan vien,Nu,44,21,Dai hoc,12.47,Thấp,Thấp
+NV0985,Da Nang,Hanh chinh,Nhan vien,Nam,26,1,Trung cap,10.73,Thấp,Thấp
+NV0986,Can Tho,Hanh chinh,Nhan vien,Nu,35,13,Dai hoc,11.24,Thấp,Thấp
+NV0987,Ha Noi,Hanh chinh,Giam doc,Nu,42,17,Dai hoc,52.57,Cao,Cao
+NV0988,Ho Chi Minh,Hanh chinh,Truong phong,Nam,43,21,Thac si,42.77,Cao,Cao
+NV0989,Ho Chi Minh,Hanh chinh,Pho phong,Nam,45,22,Thac si,36.46,Cao,Cao
+NV0990,Can Tho,Hanh chinh,Chuyen vien,Nu,22,0,Dai hoc,15.28,Thấp,Thấp
+NV0991,Hai Phong,Hanh chinh,Nhan vien,Nam,56,31,Dai hoc,13.87,Thấp,Thấp
+NV0992,Ho Chi Minh,Hanh chinh,Truong phong,Nam,30,8,Tien si,43.85,Cao,Cao
+NV0993,Da Nang,Hanh chinh,Chuyen vien,Nam,36,11,Dai hoc,17.55,Thấp,Thấp
+NV0994,Hai Phong,Hanh chinh,Chuyen vien,Nam,42,19,Dai hoc,19.15,Thấp,Thấp
+NV0995,Can Tho,Hanh chinh,Chuyen vien,Nu,45,23,Dai hoc,16.7,Thấp,Trung bình
+NV0996,Hai Phong,Hanh chinh,Truong phong,Nam,60,37,Thac si,38.39,Cao,Cao
+NV0997,Da Nang,Hanh chinh,Chuyen vien,Nam,37,13,Thac si,20.93,Thấp,Thấp
+NV0998,Ha Noi,Hanh chinh,Truong phong,Nam,47,22,Dai hoc,36.23,Cao,Cao
+NV0999,Hai Phong,Hanh chinh,Chuyen vien,Nu,35,11,Dai hoc,42.24,Cao,Cao
+NV1000,Can Tho,Hanh chinh,Nhan vien,Nam,25,1,Dai hoc,9.51,Thấp,Thấp
+NV1001,Da Nang,Hanh chinh,Pho phong,Nu,23,1,Trung cap,18.13,Thấp,Thấp
+NV1002,Ho Chi Minh,Hanh chinh,Chuyen vien,Nam,35,11,Dai hoc,24.87,Trung bình,Trung bình
+NV1003,Ho Chi Minh,Hanh chinh,Nhan vien,Nam,35,12,Dai hoc,17.1,Thấp,Thấp
+NV1004,Can Tho,Hanh chinh,Giam doc,Nam,39,15,Thac si,52.26,Cao,Cao
+NV1005,Ho Chi Minh,Hanh chinh,Chuyen vien,Nu,40,16,Cao dang,20.18,Thấp,Thấp
+NV1006,Da Nang,Hanh chinh,Pho phong,Nam,45,21,Dai hoc,24.79,Trung bình,Trung bình
+NV1007,Can Tho,Hanh chinh,Nhan vien,Nu,37,15,Dai hoc,12.54,Thấp,Thấp
+NV1008,Ho Chi Minh,Hanh chinh,Truong phong,Nam,28,3,Dai hoc,32.68,Cao,Cao
+NV1009,Hai Phong,Hanh chinh,Nhan vien,Nu,34,10,Dai hoc,9.89,Thấp,Thấp
+NV1010,Ho Chi Minh,Hanh chinh,Nhan vien,Nam,41,18,Thac si,17.54,Thấp,Thấp
+NV1011,Da Nang,Hanh chinh,Nhan vien,Nam,31,7,Thac si,14.93,Thấp,Thấp
+NV1012,Da Nang,Hanh chinh,Truong phong,Nam,34,9,Tien si,39.74,Cao,Cao
+NV1013,Hai Phong,Hanh chinh,Nhan vien,Nu,44,22,Tien si,18.96,Thấp,Thấp
+NV1014,Da Nang,Hanh chinh,Nhan vien,Nam,35,13,Thac si,16.4,Thấp,Thấp
+NV1015,Hai Phong,Hanh chinh,Pho phong,Nam,27,2,Dai hoc,21.77,Trung bình,Trung bình
+NV1016,Hai Phong,Hanh chinh,Truong phong,Nu,42,19,Tien si,41.48,Cao,Cao
+NV1017,Ha Noi,Hanh chinh,Chuyen vien,Nam,35,13,Thac si,22.29,Trung bình,Trung bình
+NV1018,Da Nang,Hanh chinh,Nhan vien,Nam,39,14,Cao dang,13.52,Thấp,Thấp
+NV1019,Da Nang,Hanh chinh,Nhan vien,Nam,47,22,Dai hoc,15.19,Thấp,Thấp
+NV1020,Ha Noi,Hanh chinh,Pho phong,Nu,47,24,Dai hoc,28.31,Trung bình,Trung bình
+NV1021,Hai Phong,Hanh chinh,Truong phong,Nam,29,4,Dai hoc,26.91,Trung bình,Trung bình
+NV1022,Can Tho,Hanh chinh,Truong phong,Nu,33,9,Thac si,30.1,Trung bình,Cao
+NV1023,Ha Noi,Hanh chinh,Nhan vien,Nam,37,14,Trung cap,12.01,Thấp,Thấp
+NV1024,Hai Phong,Hanh chinh,Chuyen vien,Nu,47,25,Dai hoc,20.7,Thấp,Thấp
+NV1025,Can Tho,Hanh chinh,Chuyen vien,Nu,36,12,Dai hoc,16.09,Thấp,Thấp
+NV1026,Da Nang,Hanh chinh,Nhan vien,Nam,32,8,Dai hoc,13.64,Thấp,Thấp
+NV1027,Hai Phong,Hanh chinh,Pho phong,Nam,42,17,Dai hoc,21.93,Trung bình,Trung bình
+NV1028,Da Nang,Hanh chinh,Chuyen vien,Nam,35,10,Dai hoc,18.25,Thấp,Thấp
+NV1029,Ha Noi,Hanh chinh,Chuyen vien,Nam,31,6,Dai hoc,18.0,Thấp,Thấp
+NV1030,Hai Phong,Hanh chinh,Chuyen vien,Nu,52,28,Dai hoc,19.77,Thấp,Thấp
+NV1031,Ho Chi Minh,Hanh chinh,Giam doc,Nam,42,18,Dai hoc,58.52,Cao,Cao
+NV1032,Ha Noi,Hanh chinh,Chuyen vien,Nam,28,4,Thac si,24.18,Trung bình,Trung bình
+NV1033,Ho Chi Minh,Hanh chinh,Truong phong,Nu,30,6,Tien si,43.07,Cao,Cao
+NV1034,Ho Chi Minh,Hanh chinh,Nhan vien,Nu,27,2,Thac si,19.35,Thấp,Thấp
+NV1035,Ho Chi Minh,Hanh chinh,Nhan vien,Nu,47,25,Thac si,19.54,Thấp,Thấp
+NV1036,Ho Chi Minh,Hanh chinh,Nhan vien,Nu,34,10,Dai hoc,14.36,Thấp,Thấp
+NV1037,Hai Phong,Hanh chinh,Chuyen vien,Nam,37,14,Dai hoc,20.45,Thấp,Thấp
+NV1038,Hai Phong,Hanh chinh,Pho phong,Nam,56,34,Dai hoc,27.41,Trung bình,Trung bình
+NV1039,Da Nang,Hanh chinh,Nhan vien,Nam,26,2,Dai hoc,12.92,Thấp,Thấp
+NV1040,Ho Chi Minh,Hanh chinh,Nhan vien,Nu,30,6,Dai hoc,14.07,Thấp,Thấp
+NV1041,Can Tho,Hanh chinh,Nhan vien,Nam,30,7,Dai hoc,12.25,Thấp,Thấp
+NV1042,Hai Phong,Hanh chinh,Pho phong,Nu,56,32,Dai hoc,27.88,Trung bình,Trung bình
+NV1043,Hai Phong,Hanh chinh,Nhan vien,Nu,44,22,Dai hoc,13.8,Thấp,Thấp
+NV1044,Hai Phong,Hanh chinh,Nhan vien,Nu,30,7,Dai hoc,13.85,Thấp,Thấp
+NV1045,Ha Noi,Hanh chinh,Nhan vien,Nu,33,11,Thac si,17.35,Thấp,Thấp
+NV1046,Ha Noi,Hanh chinh,Chuyen vien,Nu,33,8,Dai hoc,21.75,Trung bình,Trung bình
+NV1047,Hai Phong,Hanh chinh,Pho phong,Nam,22,0,Thac si,23.15,Trung bình,Trung bình
+NV1048,Ho Chi Minh,Hanh chinh,Nhan vien,Nam,50,27,Dai hoc,18.57,Thấp,Thấp
+NV1049,Hai Phong,Hanh chinh,Nhan vien,Nam,50,25,Tien si,41.71,Cao,Thấp
+NV1050,Ha Noi,Moi truong,Chuyen vien,Nam,35,10,Thac si,26.96,Trung bình,Trung bình
+NV1051,Ha Noi,Moi truong,Nhan vien,Nu,37,14,Thac si,20.05,Thấp,Thấp
+NV1052,Can Tho,Moi truong,Chuyen vien,Nam,43,18,Dai hoc,25.34,Trung bình,Trung bình
+NV1053,Hai Phong,Moi truong,Nhan vien,Nam,34,11,Thac si,18.27,Thấp,Thấp
+NV1054,Ha Noi,Moi truong,Pho giam doc,Nam,43,20,Thac si,59.52,Cao,Cao
+NV1055,Can Tho,Moi truong,Chuyen vien,Nu,53,30,Dai hoc,25.45,Trung bình,Trung bình
+NV1056,Hai Phong,Moi truong,Chuyen vien,Nam,32,8,Thac si,22.34,Trung bình,Trung bình
+NV1057,Da Nang,Moi truong,Chuyen vien,Nam,38,15,Tien si,29.84,Trung bình,Trung bình
+NV1058,Ha Noi,Moi truong,Nhan vien,Nu,26,3,Dai hoc,15.84,Thấp,Thấp
+NV1059,Hai Phong,Moi truong,Pho phong,Nu,36,13,Dai hoc,28.83,Trung bình,Trung bình
+NV1060,Ha Noi,Moi truong,Nhan vien,Nu,44,20,Dai hoc,18.39,Thấp,Thấp
+NV1061,Can Tho,Moi truong,Chuyen vien,Nam,44,21,Dai hoc,22.43,Trung bình,Trung bình
+NV1062,Ho Chi Minh,Moi truong,Nhan vien,Nam,44,20,Dai hoc,20.12,Thấp,Thấp
+NV1063,Ho Chi Minh,Moi truong,Nhan vien,Nu,33,8,Dai hoc,19.02,Thấp,Thấp
+NV1064,Ho Chi Minh,Moi truong,Pho phong,Nu,29,7,Dai hoc,31.44,Trung bình,Trung bình
+NV1065,Ha Noi,Moi truong,Chuyen vien,Nu,26,2,Dai hoc,21.37,Thấp,Thấp
+NV1066,Hai Phong,Moi truong,Nhan vien,Nam,47,24,Dai hoc,17.17,Thấp,Thấp
+NV1067,Hai Phong,Moi truong,Pho phong,Nu,40,17,Tien si,36.55,Cao,Cao
+NV1068,Da Nang,Moi truong,Nhan vien,Nu,24,0,Tien si,17.54,Thấp,Thấp
+NV1069,Hai Phong,Moi truong,Pho giam doc,Nu,48,25,Trung cap,38.85,Cao,Cao
+NV1070,Da Nang,Moi truong,Chuyen vien,Nam,27,2,Thac si,22.76,Trung bình,Trung bình
+NV1071,Ho Chi Minh,Moi truong,Nhan vien,Nam,22,0,Tien si,22.47,Trung bình,Trung bình
+NV1072,Da Nang,Moi truong,Pho phong,Nu,22,0,Dai hoc,25.05,Trung bình,Trung bình
+NV1073,Da Nang,Moi truong,Chuyen vien,Nam,28,6,Dai hoc,23.65,Trung bình,Trung bình
+NV1074,Ho Chi Minh,Moi truong,Giam doc,Nu,30,6,Thac si,69.23,Cao,Cao
+NV1075,Ho Chi Minh,Moi truong,Pho giam doc,Nam,33,11,Tien si,68.31,Cao,Cao
+NV1076,Da Nang,Moi truong,Nhan vien,Nu,34,10,Dai hoc,28.12,Trung bình,Trung bình
+NV1077,Can Tho,Moi truong,Nhan vien,Nam,40,17,Cao dang,14.63,Thấp,Thấp
+NV1078,Hai Phong,Moi truong,Pho phong,Nam,39,15,Dai hoc,27.4,Trung bình,Trung bình
+NV1079,Hai Phong,Moi truong,Nhan vien,Nam,38,16,Tien si,20.94,Thấp,Thấp
+NV1080,Can Tho,Moi truong,Giam doc,Nam,39,15,Dai hoc,53.56,Cao,Cao
+NV1081,Da Nang,Moi truong,Nhan vien,Nu,34,9,Dai hoc,13.91,Thấp,Thấp
+NV1082,Ha Noi,Moi truong,Pho phong,Nam,35,13,Tien si,40.52,Cao,Cao
+NV1083,Da Nang,Moi truong,Truong phong,Nam,44,20,Dai hoc,38.73,Cao,Cao
+NV1084,Can Tho,Moi truong,Chuyen vien,Nam,41,17,Trung cap,18.08,Thấp,Thấp
+NV1085,Ho Chi Minh,Moi truong,Pho phong,Nam,32,10,Dai hoc,30.54,Trung bình,Trung bình
+NV1086,Hai Phong,Moi truong,Chuyen vien,Nam,40,15,Dai hoc,23.1,Trung bình,Trung bình
+NV1087,Can Tho,Moi truong,Nhan vien,Nam,32,8,Dai hoc,13.61,Thấp,Thấp
+NV1088,Can Tho,Moi truong,Nhan vien,Nu,34,10,Tien si,19.73,Thấp,Thấp
+NV1089,Da Nang,Moi truong,Pho phong,Nam,22,0,Dai hoc,24.57,Trung bình,Trung bình
+NV1090,Da Nang,Moi truong,Nhan vien,Nu,29,4,Dai hoc,12.65,Thấp,Thấp
+NV1091,Da Nang,Moi truong,Nhan vien,Nam,34,11,Thac si,18.35,Thấp,Thấp
+NV1092,Da Nang,Moi truong,Pho phong,Nam,44,22,Thac si,37.75,Cao,Cao
+NV1093,Ho Chi Minh,Moi truong,Chuyen vien,Nam,54,31,Dai hoc,29.5,Trung bình,Trung bình
+NV1094,Da Nang,Moi truong,Chuyen vien,Nam,46,22,Dai hoc,24.43,Trung bình,Trung bình
+NV1095,Da Nang,Moi truong,Chuyen vien,Nam,38,14,Dai hoc,20.21,Thấp,Thấp
+NV1096,Ho Chi Minh,Moi truong,Pho phong,Nu,47,23,Dai hoc,33.83,Cao,Cao
+NV1097,Hai Phong,Moi truong,Chuyen vien,Nam,43,20,Dai hoc,23.23,Trung bình,Trung bình
+NV1098,Hai Phong,Moi truong,Nhan vien,Nam,59,37,Dai hoc,21.16,Thấp,Thấp
+NV1099,Can Tho,Moi truong,Nhan vien,Nam,50,27,Dai hoc,17.45,Thấp,Thấp
+NV1100,Hai Phong,Moi truong,Nhan vien,Nam,35,12,Thac si,18.5,Thấp,Thấp
+NV1101,Da Nang,Moi truong,Chuyen vien,Nu,37,13,Tien si,29.95,Trung bình,Trung bình
+NV1102,Ha Noi,Moi truong,Chuyen vien,Nam,37,13,Thac si,25.95,Trung bình,Trung bình
+NV1103,Can Tho,Moi truong,Nhan vien,Nu,54,30,Dai hoc,15.3,Thấp,Thấp
+NV1104,Ha Noi,Moi truong,Nhan vien,Nam,26,4,Thac si,14.68,Thấp,Thấp
+NV1105,Can Tho,Moi truong,Nhan vien,Nam,38,15,Dai hoc,17.52,Thấp,Thấp
+NV1106,Ha Noi,Moi truong,Chuyen vien,Nu,47,22,Cao dang,23.91,Trung bình,Trung bình
+NV1107,Ho Chi Minh,Moi truong,Nhan vien,Nu,49,24,Dai hoc,21.65,Trung bình,Thấp
+NV1108,Ho Chi Minh,Moi truong,Pho phong,Nu,44,20,Dai hoc,32.95,Cao,Cao
+NV1109,Can Tho,Moi truong,Nhan vien,Nam,37,15,Cao dang,13.96,Thấp,Thấp
+NV1110,Da Nang,Moi truong,Nhan vien,Nam,31,7,Trung cap,12.58,Thấp,Thấp
+NV1111,Hai Phong,Moi truong,Pho phong,Nam,40,18,Dai hoc,26.91,Trung bình,Trung bình
+NV1112,Ha Noi,Moi truong,Truong phong,Nam,52,29,Dai hoc,96.71,Cao,Cao
+NV1113,Ho Chi Minh,Moi truong,Chuyen vien,Nam,30,8,Cao dang,22.63,Trung bình,Trung bình
+NV1114,Hai Phong,Moi truong,Nhan vien,Nu,32,7,Tien si,19.19,Thấp,Thấp
+NV1115,Ho Chi Minh,Moi truong,Giam doc,Nam,31,8,Thac si,71.93,Cao,Cao
+NV1116,Da Nang,Moi truong,Pho phong,Nam,37,14,Thac si,32.93,Cao,Cao
+NV1117,Can Tho,Moi truong,Nhan vien,Nam,38,15,Cao dang,12.93,Thấp,Thấp
+NV1118,Can Tho,Moi truong,Pho phong,Nam,53,28,Dai hoc,30.2,Trung bình,Trung bình
+NV1119,Can Tho,Moi truong,Nhan vien,Nu,30,7,Dai hoc,14.1,Thấp,Thấp
+NV1120,Hai Phong,Moi truong,Pho phong,Nu,33,9,Cao dang,20.93,Thấp,Thấp
+NV1121,Ha Noi,Moi truong,Nhan vien,Nam,44,19,Dai hoc,14.66,Thấp,Thấp
+NV1122,Da Nang,Moi truong,Chuyen vien,Nam,44,19,Dai hoc,25.12,Trung bình,Trung bình
+NV1123,Ho Chi Minh,Moi truong,Pho giam doc,Nam,43,21,Thac si,138.46,Cao,Cao
+NV1124,Ha Noi,Moi truong,Pho giam doc,Nu,32,10,Dai hoc,47.72,Cao,Cao
+NV1125,Can Tho,Moi truong,Pho phong,Nam,29,6,Dai hoc,24.95,Trung bình,Trung bình
+NV1126,Can Tho,Moi truong,Truong phong,Nam,30,6,Dai hoc,32.77,Cao,Cao
+NV1127,Hai Phong,Moi truong,Chuyen vien,Nam,26,2,Dai hoc,19.32,Thấp,Thấp
+NV1128,Ho Chi Minh,Moi truong,Nhan vien,Nu,22,0,Thac si,19.59,Thấp,Thấp
+NV1129,Can Tho,Moi truong,Nhan vien,Nam,41,16,Trung cap,12.23,Thấp,Thấp
+NV1130,Ho Chi Minh,Moi truong,Nhan vien,Nam,36,14,Dai hoc,19.2,Thấp,Thấp
+NV1131,Da Nang,Moi truong,Nhan vien,Nu,31,8,Tien si,20.95,Thấp,Thấp
+NV1132,Ha Noi,Moi truong,Pho phong,Nam,35,13,Thac si,36.39,Cao,Cao
+NV1133,Ho Chi Minh,Moi truong,Chuyen vien,Nam,49,26,Thac si,73.75,Cao,Cao
+NV1134,Can Tho,Moi truong,Truong phong,Nam,54,31,Thac si,41.79,Cao,Cao
+NV1135,Hai Phong,Moi truong,Chuyen vien,Nu,51,26,Dai hoc,22.36,Trung bình,Trung bình
+NV1136,Hai Phong,Moi truong,Pho giam doc,Nu,42,17,Dai hoc,41.14,Cao,Cao
+NV1137,Hai Phong,Moi truong,Pho phong,Nu,38,13,Dai hoc,26.37,Trung bình,Trung bình
+NV1138,Da Nang,Moi truong,Nhan vien,Nam,38,16,Thac si,18.26,Thấp,Thấp
+NV1139,Da Nang,Moi truong,Nhan vien,Nam,47,24,Cao dang,18.53,Thấp,Thấp
+NV1140,Can Tho,Moi truong,Chuyen vien,Nu,27,5,Thac si,24.13,Trung bình,Trung bình
+NV1141,Da Nang,Moi truong,Chuyen vien,Nu,52,28,Tien si,32.41,Cao,Trung bình
+NV1142,Ho Chi Minh,Moi truong,Chuyen vien,Nu,44,19,Dai hoc,29.82,Trung bình,Trung bình
+NV1143,Ho Chi Minh,Moi truong,Nhan vien,Nam,32,9,Dai hoc,17.68,Thấp,Thấp
+NV1144,Ha Noi,Moi truong,Chuyen vien,Nu,22,0,Dai hoc,22.82,Trung bình,Trung bình
+NV1145,Ho Chi Minh,Moi truong,Nhan vien,Nam,25,1,Cao dang,16.37,Thấp,Thấp
+NV1146,Da Nang,Moi truong,Nhan vien,Nam,28,4,Cao dang,13.66,Thấp,Thấp
+NV1147,Ha Noi,Moi truong,Nhan vien,Nam,36,14,Dai hoc,19.55,Thấp,Thấp
+NV1148,Can Tho,Moi truong,Pho phong,Nam,33,10,Dai hoc,24.16,Trung bình,Trung bình
+NV1149,Ha Noi,Moi truong,Pho phong,Nam,39,14,Thac si,36.3,Cao,Cao
+NV1150,Ho Chi Minh,CNTT,Nhan vien,Nam,39,16,Dai hoc,29.98,Trung bình,Cao
+NV1151,Can Tho,CNTT,Truong phong,Nu,42,19,Dai hoc,51.98,Cao,Cao
+NV1152,Ha Noi,CNTT,Nhan vien,Nam,28,4,Dai hoc,25.25,Trung bình,Trung bình
+NV1153,Ho Chi Minh,CNTT,Pho phong,Nam,34,11,Thac si,53.16,Cao,Cao
+NV1154,Ho Chi Minh,CNTT,Pho phong,Nam,26,3,Cao dang,47.93,Cao,Cao
+NV1155,Hai Phong,CNTT,Truong phong,Nu,33,9,Dai hoc,49.53,Cao,Cao
+NV1156,Da Nang,CNTT,Chuyen vien,Nam,32,7,Cao dang,27.69,Trung bình,Trung bình
+NV1157,Hai Phong,CNTT,Nhan vien,Nam,47,23,Dai hoc,27.21,Trung bình,Trung bình
+NV1158,Can Tho,CNTT,Chuyen vien,Nu,37,15,Thac si,39.85,Cao,Cao
+NV1159,Da Nang,CNTT,Truong phong,Nam,53,28,Dai hoc,63.77,Cao,Cao
+NV1160,Can Tho,CNTT,Pho phong,Nam,51,27,Dai hoc,47.21,Cao,Cao
+NV1161,Can Tho,CNTT,Chuyen vien,Nam,33,11,Thac si,36.37,Cao,Cao
+NV1162,Ho Chi Minh,CNTT,Nhan vien,Nam,42,19,Dai hoc,31.43,Trung bình,Trung bình
+NV1163,Hai Phong,CNTT,Chuyen vien,Nam,26,4,Thac si,36.47,Cao,Cao
+NV1164,Ha Noi,CNTT,Pho giam doc,Nu,26,2,Thac si,77.89,Cao,Cao
+NV1165,Ho Chi Minh,CNTT,Nhan vien,Nam,33,8,Trung cap,19.27,Thấp,Thấp
+NV1166,Da Nang,CNTT,Nhan vien,Nam,44,22,Trung cap,23.15,Trung bình,Trung bình
+NV1167,Ha Noi,CNTT,Chuyen vien,Nu,48,24,Dai hoc,44.33,Cao,Cao
+NV1168,Can Tho,CNTT,Giam doc,Nam,45,21,Thac si,102.94,Cao,Cao
+NV1169,Da Nang,CNTT,Truong phong,Nam,43,20,Thac si,64.77,Cao,Cao
+NV1170,Ho Chi Minh,CNTT,Pho giam doc,Nu,22,0,Tien si,97.75,Cao,Cao
+NV1171,Ha Noi,CNTT,Nhan vien,Nu,22,0,Dai hoc,24.77,Trung bình,Trung bình
+NV1172,Can Tho,CNTT,Chuyen vien,Nam,30,6,Thac si,36.27,Cao,Cao
+NV1173,Da Nang,CNTT,Nhan vien,Nam,35,12,Thac si,25.92,Trung bình,Trung bình
+NV1174,Hai Phong,CNTT,Pho phong,Nam,24,2,Dai hoc,37.84,Cao,Cao
+NV1175,Can Tho,CNTT,Nhan vien,Nu,35,12,Dai hoc,23.6,Trung bình,Trung bình
+NV1176,Ho Chi Minh,CNTT,Nhan vien,Nam,46,22,Thac si,33.7,Cao,Cao
+NV1177,Da Nang,CNTT,Truong phong,Nam,30,7,Dai hoc,50.71,Cao,Cao
+NV1178,Hai Phong,CNTT,Pho phong,Nu,38,16,Trung cap,37.39,Cao,Cao
+NV1179,Hai Phong,CNTT,Chuyen vien,Nu,45,20,Dai hoc,38.64,Cao,Cao
+NV1180,Hai Phong,CNTT,Pho phong,Nam,61,37,Thac si,62.62,Cao,Cao
+NV1181,Da Nang,CNTT,Nhan vien,Nu,35,11,Dai hoc,23.31,Trung bình,Trung bình
+NV1182,Ha Noi,CNTT,Nhan vien,Nam,35,10,Dai hoc,28.88,Trung bình,Trung bình
+NV1183,Ho Chi Minh,CNTT,Pho phong,Nu,36,12,Dai hoc,57.04,Cao,Cao
+NV1184,Ha Noi,CNTT,Pho phong,Nu,40,16,Dai hoc,50.53,Cao,Cao
+NV1185,Ha Noi,CNTT,Pho phong,Nam,43,18,Tien si,71.65,Cao,Cao
+NV1186,Hai Phong,CNTT,Nhan vien,Nam,40,17,Thac si,28.26,Trung bình,Trung bình
+NV1187,Da Nang,CNTT,Pho phong,Nu,41,16,Dai hoc,48.1,Cao,Cao
+NV1188,Ho Chi Minh,CNTT,Nhan vien,Nam,39,15,Dai hoc,33.61,Cao,Cao
+NV1189,Da Nang,CNTT,Pho phong,Nam,55,30,Dai hoc,52.44,Cao,Cao
+NV1190,Hai Phong,CNTT,Chuyen vien,Nu,52,27,Thac si,43.71,Cao,Cao
+NV1191,Ha Noi,CNTT,Pho phong,Nu,44,22,Dai hoc,107.92,Cao,Cao
+NV1192,Ho Chi Minh,CNTT,Chuyen vien,Nu,43,20,Dai hoc,45.0,Cao,Cao
+NV1193,Ho Chi Minh,CNTT,Giam doc,Nu,37,12,Dai hoc,98.58,Cao,Cao
+NV1194,Da Nang,CNTT,Nhan vien,Nu,29,6,Cao dang,20.21,Thấp,Thấp
+NV1195,Can Tho,CNTT,Nhan vien,Nam,49,26,Dai hoc,27.38,Trung bình,Trung bình
+NV1196,Ha Noi,CNTT,Chuyen vien,Nam,55,33,Dai hoc,51.76,Cao,Cao
+NV1197,Hai Phong,CNTT,Nhan vien,Nu,30,5,Dai hoc,24.21,Trung bình,Trung bình
+NV1198,Can Tho,CNTT,Nhan vien,Nam,27,5,Dai hoc,23.7,Trung bình,Trung bình
+NV1199,Can Tho,CNTT,Pho phong,Nam,29,6,Thac si,45.7,Cao,Cao
+NV1200,Hai Phong,CNTT,Giam doc,Nam,26,1,Thac si,82.2,Cao,Cao
+NV1201,Can Tho,CNTT,Chuyen vien,Nam,47,23,Thac si,41.33,Cao,Cao
+NV1202,Hai Phong,CNTT,Pho phong,Nam,22,0,Tien si,45.48,Cao,Cao
+NV1203,Hai Phong,CNTT,Pho giam doc,Nu,49,24,Thac si,81.21,Cao,Cao
+NV1204,Hai Phong,CNTT,Pho giam doc,Nu,34,12,Thac si,76.87,Cao,Cao
+NV1205,Ho Chi Minh,CNTT,Nhan vien,Nu,40,18,Trung cap,27.32,Trung bình,Trung bình
+NV1206,Can Tho,CNTT,Chuyen vien,Nam,36,13,Thac si,35.93,Cao,Cao
+NV1207,Ha Noi,CNTT,Chuyen vien,Nam,60,36,Thac si,51.32,Cao,Cao
+NV1208,Hai Phong,CNTT,Pho giam doc,Nu,38,13,Dai hoc,64.93,Cao,Cao
+NV1209,Ho Chi Minh,CNTT,Nhan vien,Nu,36,11,Dai hoc,24.81,Trung bình,Trung bình
+NV1210,Hai Phong,CNTT,Nhan vien,Nu,39,17,Dai hoc,25.54,Trung bình,Trung bình
+NV1211,Ha Noi,CNTT,Giam doc,Nu,36,12,Dai hoc,96.28,Cao,Cao
+NV1212,Ho Chi Minh,CNTT,Chuyen vien,Nam,25,0,Dai hoc,36.31,Cao,Cao
+NV1213,Can Tho,CNTT,Nhan vien,Nam,44,20,Thac si,27.84,Trung bình,Trung bình
+NV1214,Ha Noi,CNTT,Nhan vien,Nam,24,1,Thac si,30.15,Trung bình,Trung bình
+NV1215,Ho Chi Minh,CNTT,Truong phong,Nu,22,0,Trung cap,48.84,Cao,Cao
+NV1216,Ho Chi Minh,CNTT,Truong phong,Nu,29,6,Dai hoc,58.49,Cao,Cao
+NV1217,Ha Noi,CNTT,Nhan vien,Nu,30,7,Dai hoc,45.29,Cao,Cao
+NV1218,Can Tho,CNTT,Chuyen vien,Nam,22,0,Thac si,29.89,Trung bình,Trung bình
+NV1219,Ha Noi,CNTT,Nhan vien,Nam,30,7,Cao dang,20.46,Thấp,Thấp
+NV1220,Can Tho,CNTT,Nhan vien,Nam,31,8,Dai hoc,23.07,Trung bình,Trung bình
+NV1221,Can Tho,CNTT,Truong phong,Nam,44,22,Dai hoc,52.35,Cao,Cao
+NV1222,Da Nang,CNTT,Chuyen vien,Nu,42,19,Dai hoc,38.59,Cao,Cao
+NV1223,Da Nang,CNTT,Chuyen vien,Nam,31,7,Thac si,41.34,Cao,Cao
+NV1224,Can Tho,CNTT,Nhan vien,Nam,42,18,Dai hoc,21.85,Trung bình,Trung bình
+NV1225,Hai Phong,CNTT,Nhan vien,Nu,37,14,Thac si,26.58,Trung bình,Trung bình
+NV1226,Ha Noi,CNTT,Pho phong,Nam,53,28,Thac si,61.53,Cao,Cao
+NV1227,Hai Phong,CNTT,Nhan vien,Nam,33,10,Thac si,24.84,Trung bình,Trung bình
+NV1228,Hai Phong,CNTT,Nhan vien,Nam,49,27,Dai hoc,27.72,Trung bình,Trung bình
+NV1229,Ho Chi Minh,CNTT,Nhan vien,Nu,47,23,Dai hoc,32.81,Cao,Cao
+NV1230,Hai Phong,CNTT,Chuyen vien,Nam,38,14,Dai hoc,30.6,Trung bình,Trung bình
+NV1231,Ho Chi Minh,CNTT,Chuyen vien,Nam,37,12,Dai hoc,40.98,Cao,Cao
+NV1232,Ho Chi Minh,CNTT,Truong phong,Nam,25,2,Dai hoc,59.48,Cao,Cao
+NV1233,Can Tho,CNTT,Nhan vien,Nam,24,0,Dai hoc,19.18,Thấp,Trung bình
+NV1234,Hai Phong,CNTT,Truong phong,Nam,37,14,Dai hoc,55.11,Cao,Cao
+NV1235,Ha Noi,CNTT,Nhan vien,Nam,23,0,Cao dang,22.25,Trung bình,Trung bình
+NV1236,Hai Phong,CNTT,Pho phong,Nam,47,24,Dai hoc,48.81,Cao,Cao
+NV1237,Ha Noi,CNTT,Chuyen vien,Nam,35,12,Thac si,47.6,Cao,Cao
+NV1238,Da Nang,CNTT,Pho phong,Nam,48,23,Dai hoc,45.33,Cao,Cao
+NV1239,Hai Phong,CNTT,Chuyen vien,Nam,48,24,Dai hoc,37.85,Cao,Cao
+NV1240,Ha Noi,Phap ly,Truong phong,Nam,53,28,Tien si,79.36,Cao,Cao
+NV1241,Ho Chi Minh,Phap ly,Nhan vien,Nam,45,21,Thac si,30.67,Trung bình,Trung bình
+NV1242,Da Nang,Phap ly,Pho phong,Nam,50,25,Dai hoc,44.09,Cao,Cao
+NV1243,Ha Noi,Phap ly,Truong phong,Nam,51,27,Dai hoc,57.67,Cao,Cao
+NV1244,Can Tho,Phap ly,Nhan vien,Nu,25,2,Dai hoc,14.6,Thấp,Thấp
+NV1245,Ho Chi Minh,Phap ly,Nhan vien,Nam,38,16,Cao dang,20.36,Thấp,Thấp
+NV1246,Hai Phong,Phap ly,Chuyen vien,Nam,44,19,Dai hoc,30.87,Trung bình,Trung bình
+NV1247,Ho Chi Minh,Phap ly,Pho giam doc,Nam,41,16,Dai hoc,69.35,Cao,Cao
+NV1248,Hai Phong,Phap ly,Nhan vien,Nu,27,4,Trung cap,16.13,Thấp,Thấp
+NV1249,Hai Phong,Phap ly,Nhan vien,Nu,28,3,Dai hoc,23.23,Trung bình,Trung bình
+NV1250,Hai Phong,Phap ly,Pho phong,Nu,37,12,Thac si,39.0,Cao,Cao
+NV1251,Ho Chi Minh,Phap ly,Nhan vien,Nu,46,24,Dai hoc,26.69,Trung bình,Trung bình
+NV1252,Hai Phong,Phap ly,Nhan vien,Nu,46,21,Tien si,27.66,Trung bình,Trung bình
+NV1253,Ha Noi,Phap ly,Chuyen vien,Nu,35,13,Cao dang,28.54,Trung bình,Trung bình
+NV1254,Can Tho,Phap ly,Nhan vien,Nu,48,25,Thac si,25.56,Trung bình,Trung bình
+NV1255,Hai Phong,Phap ly,Nhan vien,Nu,45,20,Tien si,29.32,Trung bình,Trung bình
+NV1256,Hai Phong,Phap ly,Chuyen vien,Nam,39,15,Dai hoc,25.39,Trung bình,Trung bình
+NV1257,Ho Chi Minh,Phap ly,Nhan vien,Nam,45,22,Dai hoc,28.38,Trung bình,Trung bình
+NV1258,Hai Phong,Phap ly,Nhan vien,Nam,29,5,Thac si,24.64,Trung bình,Trung bình
+NV1259,Hai Phong,Phap ly,Nhan vien,Nam,45,23,Thac si,26.85,Trung bình,Trung bình
+NV1260,Hai Phong,Phap ly,Truong phong,Nu,30,5,Dai hoc,36.68,Cao,Cao
+NV1261,Ha Noi,Phap ly,Nhan vien,Nu,49,24,Dai hoc,29.63,Trung bình,Trung bình
+NV1262,Da Nang,Phap ly,Nhan vien,Nam,33,8,Dai hoc,19.16,Thấp,Thấp
+NV1263,Hai Phong,Phap ly,Chuyen vien,Nu,53,30,Dai hoc,35.78,Cao,Cao
+NV1264,Ho Chi Minh,Phap ly,Chuyen vien,Nu,35,11,Tien si,45.2,Cao,Cao
+NV1265,Ho Chi Minh,Phap ly,Pho phong,Nu,41,19,Dai hoc,47.89,Cao,Cao
+NV1266,Hai Phong,Phap ly,Truong phong,Nam,29,6,Tien si,54.46,Cao,Cao
+NV1267,Ha Noi,Phap ly,Chuyen vien,Nam,49,24,Dai hoc,35.15,Cao,Cao
+NV1268,Hai Phong,Phap ly,Pho phong,Nu,43,18,Dai hoc,39.14,Cao,Cao
+NV1269,Ha Noi,Phap ly,Pho phong,Nu,37,12,Dai hoc,40.76,Cao,Cao
+NV1270,Da Nang,Phap ly,Nhan vien,Nam,22,0,Tien si,27.42,Trung bình,Trung bình
+NV1271,Ho Chi Minh,Phap ly,Nhan vien,Nu,37,14,Cao dang,24.24,Trung bình,Thấp
+NV1272,Ha Noi,Phap ly,Truong phong,Nam,46,21,Dai hoc,53.44,Cao,Cao
+NV1273,Da Nang,Phap ly,Chuyen vien,Nu,42,18,Thac si,35.75,Cao,Trung bình
+NV1274,Can Tho,Phap ly,Truong phong,Nu,32,8,Trung cap,69.43,Cao,Cao
+NV1275,Ha Noi,Phap ly,Nhan vien,Nam,41,18,Dai hoc,26.2,Trung bình,Trung bình
+NV1276,Ha Noi,Phap ly,Giam doc,Nu,25,1,Dai hoc,76.46,Cao,Cao
+NV1277,Hai Phong,Phap ly,Truong phong,Nu,32,9,Dai hoc,111.44,Cao,Cao
+NV1278,Hai Phong,Phap ly,Giam doc,Nam,36,11,Cao dang,66.21,Cao,Cao
+NV1279,Ha Noi,Phap ly,Nhan vien,Nu,55,31,Dai hoc,27.94,Trung bình,Trung bình
+NV1280,Hai Phong,Phap ly,Nhan vien,Nam,41,17,Thac si,25.39,Trung bình,Trung bình
+NV1281,Can Tho,Phap ly,Truong phong,Nu,29,5,Dai hoc,39.07,Cao,Cao
+NV1282,Ho Chi Minh,Phap ly,Pho giam doc,Nam,47,24,Dai hoc,77.41,Cao,Cao
+NV1283,Da Nang,Phap ly,Chuyen vien,Nam,24,0,Dai hoc,28.74,Trung bình,Trung bình
+NV1284,Ho Chi Minh,Phap ly,Truong phong,Nam,28,3,Dai hoc,47.37,Cao,Cao
+NV1285,Hai Phong,Phap ly,Chuyen vien,Nam,37,13,Dai hoc,25.6,Trung bình,Trung bình
+NV1286,Ho Chi Minh,Phap ly,Nhan vien,Nam,22,0,Dai hoc,22.76,Trung bình,Trung bình
+NV1287,Ha Noi,Phap ly,Nhan vien,Nu,48,24,Cao dang,26.6,Trung bình,Trung bình
+NV1288,Ho Chi Minh,Phap ly,Chuyen vien,Nu,30,5,Dai hoc,36.54,Cao,Cao
+NV1289,Ha Noi,Phap ly,Truong phong,Nam,31,6,Thac si,55.67,Cao,Cao
+NV1290,Can Tho,Phap ly,Truong phong,Nam,37,12,Cao dang,36.99,Cao,Cao
+NV1291,Can Tho,Phap ly,Chuyen vien,Nam,27,3,Dai hoc,24.83,Trung bình,Thấp
+NV1292,Da Nang,Phap ly,Chuyen vien,Nam,28,5,Dai hoc,31.3,Trung bình,Trung bình
+NV1293,Da Nang,Phap ly,Chuyen vien,Nam,22,0,Cao dang,22.81,Trung bình,Trung bình
+NV1294,Ha Noi,Phap ly,Chuyen vien,Nu,22,0,Thac si,32.42,Cao,Trung bình
+NV1295,Can Tho,Phap ly,Nhan vien,Nam,25,3,Dai hoc,42.07,Cao,Cao
+NV1296,Da Nang,Phap ly,Nhan vien,Nu,46,22,Dai hoc,21.25,Thấp,Thấp
+NV1297,Hai Phong,Phap ly,Nhan vien,Nu,46,22,Trung cap,21.39,Thấp,Trung bình
+NV1298,Ha Noi,Phap ly,Giam doc,Nu,25,3,Cao dang,69.33,Cao,Cao
+NV1299,Hai Phong,Phap ly,Pho phong,Nam,38,16,Thac si,42.62,Cao,Cao
+NV1300,Can Tho,Phap ly,Chuyen vien,Nam,46,22,Dai hoc,29.04,Trung bình,Trung bình
+NV1301,Hai Phong,Phap ly,Nhan vien,Nam,32,7,Dai hoc,20.87,Thấp,Thấp
+NV1302,Da Nang,Phap ly,Nhan vien,Nam,44,21,Dai hoc,22.7,Trung bình,Thấp
+NV1303,Da Nang,Phap ly,Nhan vien,Nam,39,17,Tien si,26.15,Trung bình,Trung bình
+NV1304,Hai Phong,Phap ly,Nhan vien,Nam,33,8,Dai hoc,15.74,Thấp,Thấp
+NV1305,Ho Chi Minh,Phap ly,Pho phong,Nu,61,38,Dai hoc,53.53,Cao,Cao
+NV1306,Ha Noi,Phap ly,Chuyen vien,Nam,29,6,Thac si,35.35,Cao,Cao
+NV1307,Da Nang,Phap ly,Pho phong,Nam,36,12,Thac si,48.1,Cao,Cao
+NV1308,Da Nang,Phap ly,Nhan vien,Nu,46,23,Trung cap,40.47,Cao,Cao
+NV1309,Ha Noi,Phap ly,Chuyen vien,Nam,40,17,Dai hoc,37.9,Cao,Cao
+NV1310,Hai Phong,Phap ly,Pho phong,Nu,33,8,Dai hoc,32.13,Trung bình,Trung bình
+NV1311,Can Tho,Phap ly,Nhan vien,Nu,40,16,Cao dang,17.54,Thấp,Thấp
+NV1312,Can Tho,Phap ly,Giam doc,Nam,26,3,Thac si,72.87,Cao,Cao
+NV1313,Ha Noi,Phap ly,Truong phong,Nam,65,43,Thac si,73.99,Cao,Cao
+NV1314,Can Tho,Phap ly,Truong phong,Nam,53,28,Cao dang,47.71,Cao,Cao
+NV1315,Da Nang,Phap ly,Truong phong,Nu,49,26,Dai hoc,51.79,Cao,Cao
+NV1316,Ho Chi Minh,Phap ly,Nhan vien,Nu,35,11,Dai hoc,23.82,Trung bình,Trung bình
+NV1317,Ha Noi,Phap ly,Chuyen vien,Nu,30,6,Thac si,39.49,Cao,Cao
+NV1318,Hai Phong,Phap ly,Nhan vien,Nam,22,0,Dai hoc,18.89,Thấp,Thấp
+NV1319,Can Tho,Phap ly,Chuyen vien,Nu,28,3,Dai hoc,21.87,Trung bình,Trung bình
